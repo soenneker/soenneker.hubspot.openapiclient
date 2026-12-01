@@ -532919,6 +532919,8 @@
           "COULD_NOT_PARSE_ROW",
           "COULD_NOT_PARSE_TERM",
           "CREATE_ONLY_IMPORT",
+          "DEPENDENT_RECORD_DUPLICATE_PARENT_IDENTIFIER",
+          "DEPENDENT_RECORD_MISSING_PARENT",
           "DUPLICATE_ALTERNATE_ID",
           "DUPLICATE_ASSOCIATION_ID",
           "DUPLICATE_EVENT",
@@ -533031,6 +533033,14 @@
             {
               "value": "CREATE_ONLY_IMPORT",
               "name": "CreateOnlyImport"
+            },
+            {
+              "value": "DEPENDENT_RECORD_DUPLICATE_PARENT_IDENTIFIER",
+              "name": "DependentRecordDuplicateParentIdentifier"
+            },
+            {
+              "value": "DEPENDENT_RECORD_MISSING_PARENT",
+              "name": "DependentRecordMissingParent"
             },
             {
               "value": "DUPLICATE_ALTERNATE_ID",
@@ -699058,16 +699068,6 @@
           }
         }
       },
-      "crm_private_apps": {
-        "type": "apiKey",
-        "name": "private-app",
-        "in": "header"
-      },
-      "crm_private_apps_legacy": {
-        "type": "apiKey",
-        "name": "private-app-legacy",
-        "in": "header"
-      },
       "data_studio_developer_hapikey": {
         "type": "apiKey",
         "name": "hapikey",
@@ -700168,12 +700168,12 @@
           }
         }
       },
-      "crm_private_apps_2": {
+      "crm_private_apps": {
         "type": "apiKey",
         "name": "private-app",
         "in": "header"
       },
-      "crm_private_apps_legacy_2": {
+      "crm_private_apps_legacy": {
         "type": "apiKey",
         "name": "private-app-legacy",
         "in": "header"

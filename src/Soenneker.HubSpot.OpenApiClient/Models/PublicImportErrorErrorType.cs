@@ -55,6 +55,14 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         CreateOnlyImport,
         #pragma warning restore CS1591
+        [EnumMember(Value = "DEPENDENT_RECORD_DUPLICATE_PARENT_IDENTIFIER")]
+        #pragma warning disable CS1591
+        DependentRecordDuplicateParentIdentifier,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DEPENDENT_RECORD_MISSING_PARENT")]
+        #pragma warning disable CS1591
+        DependentRecordMissingParent,
+        #pragma warning restore CS1591
         [EnumMember(Value = "DUPLICATE_ALTERNATE_ID")]
         #pragma warning disable CS1591
         DuplicateAlternateId,
