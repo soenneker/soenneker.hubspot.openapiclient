@@ -3,7 +3,6 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Definitions;
-using Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Links;
 using Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Statuses;
 using System.Collections.Generic;
 using System.IO;
@@ -21,11 +20,6 @@ namespace Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSix
         public global::Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Definitions.DefinitionsRequestBuilder Definitions
         {
             get => new global::Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Definitions.DefinitionsRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The links property</summary>
-        public global::Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Links.LinksRequestBuilder Links
-        {
-            get => new global::Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Links.LinksRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The statuses property</summary>
         public global::Soenneker.HubSpot.OpenApiClient.CommunicationPreferences.TwoZeroTwoSixZeroNine.Statuses.StatusesRequestBuilder Statuses
