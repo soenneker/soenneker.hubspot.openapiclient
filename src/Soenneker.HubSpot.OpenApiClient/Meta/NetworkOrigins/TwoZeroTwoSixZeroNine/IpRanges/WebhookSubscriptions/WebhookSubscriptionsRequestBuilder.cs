@@ -18,7 +18,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Meta.NetworkOrigins.TwoZeroTwoSixZeroN
         /// <summary>Gets an item from the Soenneker.HubSpot.OpenApiClient.meta.networkOrigins.TwoZeroTwoSixZeroNine.ipRanges.webhookSubscriptions.item collection</summary>
         /// <param name="position">Unique identifier of the item</param>
         /// <returns>A <see cref="global::Soenneker.HubSpot.OpenApiClient.Meta.NetworkOrigins.TwoZeroTwoSixZeroNine.IpRanges.WebhookSubscriptions.Item.WithAppItemRequestBuilder"/></returns>
-        public global::Soenneker.HubSpot.OpenApiClient.Meta.NetworkOrigins.TwoZeroTwoSixZeroNine.IpRanges.WebhookSubscriptions.Item.WithAppItemRequestBuilder this[string position]
+        public global::Soenneker.HubSpot.OpenApiClient.Meta.NetworkOrigins.TwoZeroTwoSixZeroNine.IpRanges.WebhookSubscriptions.Item.WithAppItemRequestBuilder this[int position]
         {
             get
             {
