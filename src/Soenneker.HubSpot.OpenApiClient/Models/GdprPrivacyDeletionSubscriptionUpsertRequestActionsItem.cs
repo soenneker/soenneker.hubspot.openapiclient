@@ -28,6 +28,10 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         Restore,
         #pragma warning restore CS1591
+        [EnumMember(Value = "MERGE_REVERT")]
+        #pragma warning disable CS1591
+        MergeRevert,
+        #pragma warning restore CS1591
         [EnumMember(Value = "ASSOCIATION_ADDED")]
         #pragma warning disable CS1591
         AssociationAdded,

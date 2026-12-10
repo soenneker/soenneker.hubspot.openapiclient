@@ -37,24 +37,17 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         public bool? Archived { get => _explicitNullValueArchived; set { _explicitNullValueArchived = value; AdditionalData?.Remove("archived"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("archived"); else _explicitNullProperties?.Remove("archived"); } }
         private bool? _explicitNullValueArchived = default!;
         /// <summary>An object specifying the frequency at which billing occurs for the price book item.</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
         public global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency? BillingFrequency { get => _explicitNullValueBillingFrequency; set { _explicitNullValueBillingFrequency = value; AdditionalData?.Remove("billingFrequency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("billingFrequency"); else _explicitNullProperties?.Remove("billingFrequency"); } }
         private global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency? _explicitNullValueBillingFrequency = default!;
-#nullable restore
-#else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency BillingFrequency { get => _explicitNullValueBillingFrequency; set { _explicitNullValueBillingFrequency = value; AdditionalData?.Remove("billingFrequency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("billingFrequency"); else _explicitNullProperties?.Remove("billingFrequency"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency _explicitNullValueBillingFrequency = default!;
-#endif
         /// <summary>An object specifying the period over which billing occurs for the price book item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod? BillingPeriod { get => _explicitNullValueBillingPeriod; set { _explicitNullValueBillingPeriod = value; AdditionalData?.Remove("billingPeriod"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("billingPeriod"); else _explicitNullProperties?.Remove("billingPeriod"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod? _explicitNullValueBillingPeriod = default!;
+        public string? BillingPeriod { get => _explicitNullValueBillingPeriod; set { _explicitNullValueBillingPeriod = value; AdditionalData?.Remove("billingPeriod"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("billingPeriod"); else _explicitNullProperties?.Remove("billingPeriod"); } }
+        private string? _explicitNullValueBillingPeriod = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod BillingPeriod { get => _explicitNullValueBillingPeriod; set { _explicitNullValueBillingPeriod = value; AdditionalData?.Remove("billingPeriod"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("billingPeriod"); else _explicitNullProperties?.Remove("billingPeriod"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod _explicitNullValueBillingPeriod = default!;
+        public string BillingPeriod { get => _explicitNullValueBillingPeriod; set { _explicitNullValueBillingPeriod = value; AdditionalData?.Remove("billingPeriod"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("billingPeriod"); else _explicitNullProperties?.Remove("billingPeriod"); } }
+        private string _explicitNullValueBillingPeriod = default!;
 #endif
         /// <summary>A map of custom property names to their values, allowing for additional customization of the price book item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -77,15 +70,8 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         private global::Soenneker.HubSpot.OpenApiClient.Models.PricingUpdateRequest _explicitNullValuePricing = default!;
 #endif
         /// <summary>An object indicating the current status of the price book item.</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
         public global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus? _explicitNullValueStatus = default!;
-#nullable restore
-#else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus _explicitNullValueStatus = default!;
-#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequest"/> and sets the default values.
         /// </summary>
@@ -112,11 +98,11 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "archived", n => { Archived = n.GetBoolValue(); } },
-                { "billingFrequency", n => { BillingFrequency = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency>(global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency.CreateFromDiscriminatorValue); } },
-                { "billingPeriod", n => { BillingPeriod = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod>(global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod.CreateFromDiscriminatorValue); } },
+                { "billingFrequency", n => { var parsed = n.GetEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueBillingFrequency = default; _explicitNullProperties?.Remove("billingFrequency"); AdditionalData["billingFrequency"] = unknown; } else { BillingFrequency = parsed; AdditionalData.Remove("billingFrequency"); } } },
+                { "billingPeriod", n => { BillingPeriod = n.GetStringValue(); } },
                 { "customProperties", n => { CustomProperties = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestCustomProperties>(global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestCustomProperties.CreateFromDiscriminatorValue); } },
                 { "pricing", n => { Pricing = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PricingUpdateRequest>(global::Soenneker.HubSpot.OpenApiClient.Models.PricingUpdateRequest.CreateFromDiscriminatorValue); } },
-                { "status", n => { Status = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus>(global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus.CreateFromDiscriminatorValue); } },
+                { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
             };
         }
         /// <summary>
@@ -127,11 +113,11 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("archived", Archived);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency>("billingFrequency", BillingFrequency);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingPeriod>("billingPeriod", BillingPeriod);
+            writer.WriteEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestBillingFrequency>("billingFrequency", BillingFrequency);
+            writer.WriteStringValue("billingPeriod", BillingPeriod);
             writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestCustomProperties>("customProperties", CustomProperties);
             writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PricingUpdateRequest>("pricing", Pricing);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus>("status", Status);
+            writer.WriteEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PriceBookItemUpdateRequestStatus>("status", Status);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

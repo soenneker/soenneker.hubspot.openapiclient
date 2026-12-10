@@ -19,6 +19,8 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("property") is null) { _explicitNullValueProperty = default!; _explicitNullProperties?.Remove("property"); }
             else if (parseNode.GetChildNode("property") is { } nullNodeProperty && nullNodeProperty.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Property = null;
+            if (parseNode.GetChildNode("propertyAspect") is null) { _explicitNullValuePropertyAspect = default!; _explicitNullProperties?.Remove("propertyAspect"); }
+            else if (parseNode.GetChildNode("propertyAspect") is { } nullNodePropertyAspect && nullNodePropertyAspect.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyAspect = null;
             if (parseNode.GetChildNode("referenceType") is null) { _explicitNullValueReferenceType = default!; _explicitNullProperties?.Remove("referenceType"); }
             else if (parseNode.GetChildNode("referenceType") is { } nullNodeReferenceType && nullNodeReferenceType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReferenceType = null;
             if (parseNode.GetChildNode("timeType") is null) { _explicitNullValueTimeType = default!; _explicitNullProperties?.Remove("timeType"); }
@@ -40,6 +42,16 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
 #else
         public string Property { get => _explicitNullValueProperty; set { _explicitNullValueProperty = value; AdditionalData?.Remove("property"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property"); else _explicitNullProperties?.Remove("property"); } }
         private string _explicitNullValueProperty = default!;
+#endif
+        /// <summary>The propertyAspect property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect? PropertyAspect { get => _explicitNullValuePropertyAspect; set { _explicitNullValuePropertyAspect = value; AdditionalData?.Remove("propertyAspect"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("propertyAspect"); else _explicitNullProperties?.Remove("propertyAspect"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect? _explicitNullValuePropertyAspect = default!;
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect PropertyAspect { get => _explicitNullValuePropertyAspect; set { _explicitNullValuePropertyAspect = value; AdditionalData?.Remove("propertyAspect"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("propertyAspect"); else _explicitNullProperties?.Remove("propertyAspect"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect _explicitNullValuePropertyAspect = default!;
 #endif
         /// <summary>A string that defines the type of reference, with valid values including &apos;VALUE&apos;, &apos;UPDATED_AT&apos;, &apos;ANNIVERSARY&apos;, &apos;VALUE_WITH_ZONE_SAME_LOCAL_CONVERSION&apos;, and &apos;ANNIVERSARY_WITH_ZONE_SAME_LOCAL_CONVERSION&apos;.</summary>
         public global::Soenneker.HubSpot.OpenApiClient.Models.PropertyReferencedTimeReferenceType? ReferenceType { get => _explicitNullValueReferenceType; set { _explicitNullValueReferenceType = value; AdditionalData?.Remove("referenceType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("referenceType"); else _explicitNullProperties?.Remove("referenceType"); } }
@@ -83,9 +95,10 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(5)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "property", n => { Property = n.GetStringValue(); } },
+                { "propertyAspect", n => { PropertyAspect = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect>(global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect.CreateFromDiscriminatorValue); } },
                 { "referenceType", n => { var parsed = n.GetEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PropertyReferencedTimeReferenceType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueReferenceType = default; _explicitNullProperties?.Remove("referenceType"); AdditionalData["referenceType"] = unknown; } else { ReferenceType = parsed; AdditionalData.Remove("referenceType"); } } },
                 { "timeType", n => { var parsed = n.GetEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.EventsPropertyReferencedTimeType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueTimeType = default; _explicitNullProperties?.Remove("timeType"); AdditionalData["timeType"] = unknown; } else { TimeType = parsed; AdditionalData.Remove("timeType"); } } },
                 { "timezoneSource", n => { var parsed = n.GetEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PropertyReferencedTimeTimezoneSource>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueTimezoneSource = default; _explicitNullProperties?.Remove("timezoneSource"); AdditionalData["timezoneSource"] = unknown; } else { TimezoneSource = parsed; AdditionalData.Remove("timezoneSource"); } } },
@@ -100,6 +113,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("property", Property);
+            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PropertyAspect>("propertyAspect", PropertyAspect);
             writer.WriteEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PropertyReferencedTimeReferenceType>("referenceType", ReferenceType);
             writer.WriteEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.EventsPropertyReferencedTimeType>("timeType", TimeType);
             writer.WriteEnumValue<global::Soenneker.HubSpot.OpenApiClient.Models.PropertyReferencedTimeTimezoneSource>("timezoneSource", TimezoneSource);
