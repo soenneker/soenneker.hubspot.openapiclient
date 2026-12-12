@@ -4,9 +4,7 @@ using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Batch;
-using Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.GdprDelete;
 using Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Item;
-using Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Merge;
 using Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Search;
 using Soenneker.HubSpot.OpenApiClient.Models;
 using System.Collections.Generic;
@@ -26,16 +24,6 @@ namespace Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Comm
         public global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Batch.BatchRequestBuilder Batch
         {
             get => new global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Batch.BatchRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The gdprDelete property</summary>
-        public global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.GdprDelete.GdprDeleteRequestBuilder GdprDelete
-        {
-            get => new global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.GdprDelete.GdprDeleteRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The merge property</summary>
-        public global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Merge.MergeRequestBuilder Merge
-        {
-            get => new global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Merge.MergeRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The search property</summary>
         public global::Soenneker.HubSpot.OpenApiClient.Crm.Objects.TwoZeroTwoSixZeroNine.Commerce_payments.Search.SearchRequestBuilder Search

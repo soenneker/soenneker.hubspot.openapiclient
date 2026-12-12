@@ -1020,6 +1020,10 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         HsNumAssociatedOpenDeals,
         #pragma warning restore CS1591
+        [EnumMember(Value = "hs_person_id")]
+        #pragma warning disable CS1591
+        HsPersonId,
+        #pragma warning restore CS1591
         [EnumMember(Value = "hs_persona")]
         #pragma warning disable CS1591
         HsPersona,
@@ -1175,6 +1179,14 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         [EnumMember(Value = "hs_sequences_is_enrolled")]
         #pragma warning disable CS1591
         HsSequencesIsEnrolled,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "hs_sms_communication_subscriptions_opted_in")]
+        #pragma warning disable CS1591
+        HsSmsCommunicationSubscriptionsOptedIn,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "hs_sms_communication_subscriptions_opted_out")]
+        #pragma warning disable CS1591
+        HsSmsCommunicationSubscriptionsOptedOut,
         #pragma warning restore CS1591
         [EnumMember(Value = "hs_sms_mobilephone_communication_subscriptions_opted_in")]
         #pragma warning disable CS1591
