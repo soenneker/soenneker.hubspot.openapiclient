@@ -8,27 +8,72 @@ using System;
 namespace Soenneker.HubSpot.OpenApiClient.Models
 {
     /// <summary>
-    /// An object representing the new filter branch for the CRM object tag.
+    /// Composed type wrapper for classes <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAndFilterBranch"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAssociationFilterBranch"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAllFilterBranch"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAnyFilterBranch"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicOrFilterBranch"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicRestrictedFilterBranch"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicUnifiedEventsFilterBranch"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class PatchPublicCrmObjectTagRequestFilterBranch : IAdditionalDataHolder, IParsable
-    , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
-        // Track explicitly assigned nulls separately from absent properties.
-        private global::System.Collections.Generic.HashSet<string> _explicitNullProperties = null!;
+    public partial class PatchPublicCrmObjectTagRequestFilterBranch : IComposedTypeWrapper, IParsable
+    , global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder {
+        // Preserve ambiguous union payloads without inventing a discriminator.
+        /// <summary>The complete payload when no unique typed union branch can be selected.</summary>
+        public global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode UnrecognizedValue { get; set; } = null!;
+        public global::System.Collections.Generic.IDictionary<string, object> AdditionalData { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
 
-        public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
-        {
-        }
-
-        /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
-        public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>
-        /// Instantiates a new <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch"/> and sets the default values.
-        /// </summary>
-        public PatchPublicCrmObjectTagRequestFilterBranch()
-        {
-            AdditionalData = new Dictionary<string, object>();
-        }
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAndFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAndFilterBranch? CrmPublicAndFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAndFilterBranch CrmPublicAndFilterBranch { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAssociationFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAssociationFilterBranch? CrmPublicAssociationFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAssociationFilterBranch CrmPublicAssociationFilterBranch { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAllFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAllFilterBranch? CrmPublicNotAllFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAllFilterBranch CrmPublicNotAllFilterBranch { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAnyFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAnyFilterBranch? CrmPublicNotAnyFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAnyFilterBranch CrmPublicNotAnyFilterBranch { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicOrFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicOrFilterBranch? CrmPublicOrFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicOrFilterBranch CrmPublicOrFilterBranch { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicRestrictedFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicRestrictedFilterBranch? CrmPublicRestrictedFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicRestrictedFilterBranch CrmPublicRestrictedFilterBranch { get; set; }
+#endif
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicUnifiedEventsFilterBranch"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicUnifiedEventsFilterBranch? CrmPublicUnifiedEventsFilterBranch { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicUnifiedEventsFilterBranch CrmPublicUnifiedEventsFilterBranch { get; set; }
+#endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
@@ -37,7 +82,64 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         public static global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch(), parseNode);
+            var mappingValue = parseNode.GetChildNode("filterBranchType")?.GetStringValue();
+            var result = new global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch();
+            if("AND".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            else if("ASSOCIATION".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            else if("NOT_ALL".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            else if("NOT_ANY".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            else if("OR".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            else if("RESTRICTED".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            else if("UNIFIED_EVENTS".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+            {
+                
+            }
+            
+            var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema33894(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema31796(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema33088(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema33104(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema34164(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema34368(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema31886(unionPayload) } : null;
+            bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
+            bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
+            bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
+            bool? matchesUnionBranch3 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![3] : (bool?)false;
+            bool? matchesUnionBranch4 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![4] : (bool?)false;
+            bool? matchesUnionBranch5 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![5] : (bool?)false;
+            bool? matchesUnionBranch6 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![6] : (bool?)false;
+            int matchingUnionBranches = 0;
+            if (matchesUnionBranch0 != false) matchingUnionBranches++;
+            if (matchesUnionBranch1 != false) matchingUnionBranches++;
+            if (matchesUnionBranch2 != false) matchingUnionBranches++;
+            if (matchesUnionBranch3 != false) matchingUnionBranches++;
+            if (matchesUnionBranch4 != false) matchingUnionBranches++;
+            if (matchesUnionBranch5 != false) matchingUnionBranches++;
+            if (matchesUnionBranch6 != false) matchingUnionBranches++;
+            bool noSelectedUnionBranch = result.CrmPublicAndFilterBranch == null && result.CrmPublicAssociationFilterBranch == null && result.CrmPublicNotAllFilterBranch == null && result.CrmPublicNotAnyFilterBranch == null && result.CrmPublicOrFilterBranch == null && result.CrmPublicRestrictedFilterBranch == null && result.CrmPublicUnifiedEventsFilterBranch == null;
+            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.CrmPublicOrFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicOrFilterBranch(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.CrmPublicAndFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAndFilterBranch(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.CrmPublicNotAllFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAllFilterBranch(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch3 == true && matchingUnionBranches == 1) result.CrmPublicNotAnyFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAnyFilterBranch(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch4 == true && matchingUnionBranches == 1) result.CrmPublicRestrictedFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicRestrictedFilterBranch(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch5 == true && matchingUnionBranches == 1) result.CrmPublicUnifiedEventsFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicUnifiedEventsFilterBranch(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch6 == true && matchingUnionBranches == 1) result.CrmPublicAssociationFilterBranch = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAssociationFilterBranch(), parseNode);
+            if (result.CrmPublicAndFilterBranch == null && result.CrmPublicAssociationFilterBranch == null && result.CrmPublicNotAllFilterBranch == null && result.CrmPublicNotAnyFilterBranch == null && result.CrmPublicOrFilterBranch == null && result.CrmPublicRestrictedFilterBranch == null && result.CrmPublicUnifiedEventsFilterBranch == null) result.UnrecognizedValue = unionPayload;
+return result;
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -45,9 +147,37 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawFields) { var fields = new global::System.Collections.Generic.Dictionary<string, global::System.Action<IParseNode>>(); foreach (var entry in rawFields.GetValue()) fields[entry.Key] = _ => { }; return fields; }
+
+            if(CrmPublicAndFilterBranch != null)
             {
-            };
+                return CrmPublicAndFilterBranch.GetFieldDeserializers();
+            }
+            else if(CrmPublicAssociationFilterBranch != null)
+            {
+                return CrmPublicAssociationFilterBranch.GetFieldDeserializers();
+            }
+            else if(CrmPublicNotAllFilterBranch != null)
+            {
+                return CrmPublicNotAllFilterBranch.GetFieldDeserializers();
+            }
+            else if(CrmPublicNotAnyFilterBranch != null)
+            {
+                return CrmPublicNotAnyFilterBranch.GetFieldDeserializers();
+            }
+            else if(CrmPublicOrFilterBranch != null)
+            {
+                return CrmPublicOrFilterBranch.GetFieldDeserializers();
+            }
+            else if(CrmPublicRestrictedFilterBranch != null)
+            {
+                return CrmPublicRestrictedFilterBranch.GetFieldDeserializers();
+            }
+            else if(CrmPublicUnifiedEventsFilterBranch != null)
+            {
+                return CrmPublicUnifiedEventsFilterBranch.GetFieldDeserializers();
+            }
+            return new Dictionary<string, Action<IParseNode>>();
         }
         /// <summary>
         /// Serializes information the current object
@@ -55,9 +185,60 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <param name="writer">Serialization writer to use to serialize this model</param>
         public virtual void Serialize(ISerializationWriter writer)
         {
+            if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
+            if (CrmPublicAndFilterBranch == null && CrmPublicAssociationFilterBranch == null && CrmPublicNotAllFilterBranch == null && CrmPublicNotAnyFilterBranch == null && CrmPublicOrFilterBranch == null && CrmPublicRestrictedFilterBranch == null && CrmPublicUnifiedEventsFilterBranch == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            int selectedUnionBranches = 0;
+            if (CrmPublicAndFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicAssociationFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicNotAllFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicNotAnyFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicOrFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicRestrictedFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicUnifiedEventsFilterBranch != null) selectedUnionBranches++;
+            if (CrmPublicAndFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicAndFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicAndFilterBranch); return; }
+            if (CrmPublicAssociationFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicAssociationFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicAssociationFilterBranch); return; }
+            if (CrmPublicNotAllFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicNotAllFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicNotAllFilterBranch); return; }
+            if (CrmPublicNotAnyFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicNotAnyFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicNotAnyFilterBranch); return; }
+            if (CrmPublicOrFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicOrFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicOrFilterBranch); return; }
+            if (CrmPublicRestrictedFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicRestrictedFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicRestrictedFilterBranch); return; }
+            if (CrmPublicUnifiedEventsFilterBranch != null && selectedUnionBranches == 1) { if (CrmPublicUnifiedEventsFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmPublicUnifiedEventsFilterBranch); return; }
+
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
-            writer.WriteAdditionalData(AdditionalData);
+            if(CrmPublicAndFilterBranch != null)
+            {
+                if (CrmPublicAndFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAndFilterBranch>(null, CrmPublicAndFilterBranch);
+            }
+            else if(CrmPublicAssociationFilterBranch != null)
+            {
+                if (CrmPublicAssociationFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicAssociationFilterBranch>(null, CrmPublicAssociationFilterBranch);
+            }
+            else if(CrmPublicNotAllFilterBranch != null)
+            {
+                if (CrmPublicNotAllFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAllFilterBranch>(null, CrmPublicNotAllFilterBranch);
+            }
+            else if(CrmPublicNotAnyFilterBranch != null)
+            {
+                if (CrmPublicNotAnyFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicNotAnyFilterBranch>(null, CrmPublicNotAnyFilterBranch);
+            }
+            else if(CrmPublicOrFilterBranch != null)
+            {
+                if (CrmPublicOrFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicOrFilterBranch>(null, CrmPublicOrFilterBranch);
+            }
+            else if(CrmPublicRestrictedFilterBranch != null)
+            {
+                if (CrmPublicRestrictedFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicRestrictedFilterBranch>(null, CrmPublicRestrictedFilterBranch);
+            }
+            else if(CrmPublicUnifiedEventsFilterBranch != null)
+            {
+                if (CrmPublicUnifiedEventsFilterBranch is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
+                writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicUnifiedEventsFilterBranch>(null, CrmPublicUnifiedEventsFilterBranch);
+            }
         }
     }
 }

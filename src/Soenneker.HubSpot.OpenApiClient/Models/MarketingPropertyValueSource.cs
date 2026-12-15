@@ -139,6 +139,10 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         ConnectedAccount,
         #pragma warning restore CS1591
+        [EnumMember(Value = "CONTACT_WATERFALL")]
+        #pragma warning disable CS1591
+        ContactWaterfall,
+        #pragma warning restore CS1591
         [EnumMember(Value = "CONTACTS")]
         #pragma warning disable CS1591
         Contacts,

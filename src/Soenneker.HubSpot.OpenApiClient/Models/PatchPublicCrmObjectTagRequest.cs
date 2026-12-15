@@ -34,22 +34,22 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <summary>An object representing the new color for the CRM object tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor? Color { get => _explicitNullValueColor; set { _explicitNullValueColor = value; AdditionalData?.Remove("color"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("color"); else _explicitNullProperties?.Remove("color"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor? _explicitNullValueColor = default!;
+        public string? Color { get => _explicitNullValueColor; set { _explicitNullValueColor = value; AdditionalData?.Remove("color"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("color"); else _explicitNullProperties?.Remove("color"); } }
+        private string? _explicitNullValueColor = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor Color { get => _explicitNullValueColor; set { _explicitNullValueColor = value; AdditionalData?.Remove("color"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("color"); else _explicitNullProperties?.Remove("color"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor _explicitNullValueColor = default!;
+        public string Color { get => _explicitNullValueColor; set { _explicitNullValueColor = value; AdditionalData?.Remove("color"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("color"); else _explicitNullProperties?.Remove("color"); } }
+        private string _explicitNullValueColor = default!;
 #endif
         /// <summary>An object representing the new description for the CRM object tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription? Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription? _explicitNullValueDescription = default!;
+        public string? Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
+        private string? _explicitNullValueDescription = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription _explicitNullValueDescription = default!;
+        public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
+        private string _explicitNullValueDescription = default!;
 #endif
         /// <summary>An object representing the new filter branch for the CRM object tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -64,22 +64,22 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <summary>An object representing the new set of pipeline IDs associated with the CRM object tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds? FilterPipelineIds { get => _explicitNullValueFilterPipelineIds; set { _explicitNullValueFilterPipelineIds = value; AdditionalData?.Remove("filterPipelineIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filterPipelineIds"); else _explicitNullProperties?.Remove("filterPipelineIds"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds? _explicitNullValueFilterPipelineIds = default!;
+        public List<string>? FilterPipelineIds { get => _explicitNullValueFilterPipelineIds; set { _explicitNullValueFilterPipelineIds = value; AdditionalData?.Remove("filterPipelineIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filterPipelineIds"); else _explicitNullProperties?.Remove("filterPipelineIds"); } }
+        private List<string>? _explicitNullValueFilterPipelineIds = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds FilterPipelineIds { get => _explicitNullValueFilterPipelineIds; set { _explicitNullValueFilterPipelineIds = value; AdditionalData?.Remove("filterPipelineIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filterPipelineIds"); else _explicitNullProperties?.Remove("filterPipelineIds"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds _explicitNullValueFilterPipelineIds = default!;
+        public List<string> FilterPipelineIds { get => _explicitNullValueFilterPipelineIds; set { _explicitNullValueFilterPipelineIds = value; AdditionalData?.Remove("filterPipelineIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filterPipelineIds"); else _explicitNullProperties?.Remove("filterPipelineIds"); } }
+        private List<string> _explicitNullValueFilterPipelineIds = default!;
 #endif
         /// <summary>An object representing the new name for the CRM object tag.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName? _explicitNullValueName = default!;
+        public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
+        private string? _explicitNullValueName = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName _explicitNullValueName = default!;
+        public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
+        private string _explicitNullValueName = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequest"/> and sets the default values.
@@ -106,11 +106,11 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(5)
             {
-                { "color", n => { Color = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor>(global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor.CreateFromDiscriminatorValue); } },
-                { "description", n => { Description = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription>(global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription.CreateFromDiscriminatorValue); } },
+                { "color", n => { Color = n.GetStringValue(); } },
+                { "description", n => { Description = n.GetStringValue(); } },
                 { "filterBranch", n => { FilterBranch = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch>(global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch.CreateFromDiscriminatorValue); } },
-                { "filterPipelineIds", n => { FilterPipelineIds = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds>(global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds.CreateFromDiscriminatorValue); } },
-                { "name", n => { Name = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName>(global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName.CreateFromDiscriminatorValue); } },
+                { "filterPipelineIds", n => { FilterPipelineIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "name", n => { Name = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -120,11 +120,11 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestColor>("color", Color);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestDescription>("description", Description);
+            writer.WriteStringValue("color", Color);
+            writer.WriteStringValue("description", Description);
             writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterBranch>("filterBranch", FilterBranch);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestFilterPipelineIds>("filterPipelineIds", FilterPipelineIds);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.PatchPublicCrmObjectTagRequestName>("name", Name);
+            writer.WriteCollectionOfPrimitiveValues<string>("filterPipelineIds", FilterPipelineIds);
+            writer.WriteStringValue("name", Name);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

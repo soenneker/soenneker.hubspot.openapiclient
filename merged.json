@@ -16419,7 +16419,7 @@
         "security": [
           {
             "cms_oauth2_8": [
-              "content"
+              "cms.site_search.read"
             ]
           }
         ],
@@ -16655,7 +16655,7 @@
         "security": [
           {
             "cms_oauth2_8": [
-              "content"
+              "cms.site_search.read"
             ]
           }
         ],
@@ -91728,7 +91728,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -91739,6 +91749,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -91754,6 +91769,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -91789,6 +91809,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -91873,17 +91898,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -91983,12 +92008,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -92265,7 +92290,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -92276,6 +92311,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -92291,6 +92331,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -92326,6 +92371,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -92410,17 +92460,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -92520,12 +92570,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -92764,7 +92814,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -92775,6 +92835,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -92790,6 +92855,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -92825,6 +92895,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -92909,17 +92984,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -93019,12 +93094,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -93303,7 +93378,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -93314,6 +93399,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -93329,6 +93419,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -93364,6 +93459,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -93448,17 +93548,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -93558,12 +93658,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -93839,7 +93939,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -93850,6 +93960,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -93865,6 +93980,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -93900,6 +94020,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -93984,17 +94109,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -94094,12 +94219,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -94363,7 +94488,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -94374,6 +94509,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -94389,6 +94529,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -94424,6 +94569,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -94508,17 +94658,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -94618,12 +94768,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -94887,7 +95037,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -94898,6 +95058,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -94913,6 +95078,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -94948,6 +95118,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -95032,17 +95207,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -95142,12 +95317,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -95394,7 +95569,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -95405,6 +95590,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -95420,6 +95610,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -95455,6 +95650,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -95539,17 +95739,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -95649,12 +95849,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -95963,7 +96163,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -95974,6 +96184,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -95989,6 +96204,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -96024,6 +96244,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -96108,17 +96333,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -96218,12 +96443,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -96461,7 +96686,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -96472,6 +96707,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -96487,6 +96727,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -96522,6 +96767,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -96606,17 +96856,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -96716,12 +96966,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -96987,7 +97237,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -96998,6 +97258,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -97013,6 +97278,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -97048,6 +97318,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -97132,17 +97407,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -97242,12 +97517,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -97486,7 +97761,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -97497,6 +97782,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -97512,6 +97802,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -97547,6 +97842,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -97631,17 +97931,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -97741,12 +98041,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -97990,7 +98290,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -98001,6 +98311,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -98016,6 +98331,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -98051,6 +98371,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -98135,17 +98460,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -98245,12 +98570,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -98528,7 +98853,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.deal_plan_milestones.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.invoices.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.read"
             ]
           },
           {
@@ -98539,6 +98874,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.calls.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.write"
             ]
           },
           {
@@ -98554,6 +98894,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.meetings.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_splits.read"
             ]
           },
           {
@@ -98589,6 +98934,11 @@
           {
             "crm_oauth2_13": [
               "crm.objects.carts.write"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
+              "crm.objects.deal_plans.write"
             ]
           },
           {
@@ -98673,17 +99023,17 @@
           },
           {
             "crm_oauth2_13": [
+              "crm.objects.quote_templates.read"
+            ]
+          },
+          {
+            "crm_oauth2_13": [
               "crm.objects.custom.write"
             ]
           },
           {
             "crm_oauth2_13": [
               "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_13": [
-              "tickets.sensitive.v2"
             ]
           },
           {
@@ -98783,12 +99133,12 @@
           },
           {
             "crm_oauth2_13": [
-              "crm.objects.quotes.write"
+              "crm.objects.deal_plan_milestones.write"
             ]
           },
           {
             "crm_oauth2_13": [
-              "tickets.highly_sensitive.v2"
+              "crm.objects.quotes.write"
             ]
           },
           {
@@ -274945,7 +275295,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/crm_object_schemas_CollectionResponseObjectSchemaNoPaging"
+                  "$ref": "#/components/schemas/CollectionResponseObjectSchemaMarch2027NoPaging"
                 },
                 "example": null
               }
@@ -275094,7 +275444,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/crm_object_schemas_CollectionResponseObjectSchemaNoPaging"
+                  "$ref": "#/components/schemas/CollectionResponseObjectSchemaMarch2027NoPaging"
                 },
                 "example": null
               }
@@ -555311,28 +555661,36 @@
       },
       "PatchPublicCrmObjectTagRequest": {
         "required": [
-          "color",
-          "description",
-          "filterBranch",
-          "filterPipelineIds",
-          "name"
+          "filterBranch"
         ],
         "type": "object",
         "properties": {
           "color": {
-            "$ref": "#/components/schemas/PatchPublicCrmObjectTagRequestColorProperty"
+            "type": "string",
+            "description": "An object representing the new color for the CRM object tag.",
+            "example": null
           },
           "description": {
-            "$ref": "#/components/schemas/PatchPublicCrmObjectTagRequestDescriptionProperty"
+            "type": "string",
+            "description": "An object representing the new description for the CRM object tag.",
+            "example": null
           },
           "filterBranch": {
-            "$ref": "#/components/schemas/PatchPublicCrmObjectTagRequestFilterBranchProperty"
+            "$ref": "#/components/schemas/PatchPublicCrmObjectTagRequestFilterBranch"
           },
           "filterPipelineIds": {
-            "$ref": "#/components/schemas/PatchPublicCrmObjectTagRequestFilterPipelineIdsProperty"
+            "type": "array",
+            "items": {
+              "type": "string",
+              "example": null
+            },
+            "description": "An object representing the new set of pipeline IDs associated with the CRM object tag.",
+            "example": null
           },
           "name": {
-            "$ref": "#/components/schemas/PatchPublicCrmObjectTagRequestNameProperty"
+            "type": "string",
+            "description": "An object representing the new name for the CRM object tag.",
+            "example": null
           }
         },
         "example": null
@@ -558104,6 +558462,52 @@
         },
         "example": null
       },
+      "PatchPublicCrmObjectTagRequestFilterBranch": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/crm_PublicOrFilterBranch"
+          },
+          {
+            "$ref": "#/components/schemas/crm_PublicAndFilterBranch"
+          },
+          {
+            "$ref": "#/components/schemas/crm_PublicNotAllFilterBranch"
+          },
+          {
+            "$ref": "#/components/schemas/crm_PublicNotAnyFilterBranch"
+          },
+          {
+            "$ref": "#/components/schemas/crm_PublicRestrictedFilterBranch"
+          },
+          {
+            "$ref": "#/components/schemas/crm_PublicUnifiedEventsFilterBranch"
+          },
+          {
+            "$ref": "#/components/schemas/crm_PublicAssociationFilterBranch"
+          }
+        ],
+        "description": "An object representing the new filter branch for the CRM object tag.",
+        "discriminator": {
+          "propertyName": "filterBranchType",
+          "mapping": {
+            "OR": "#/components/schemas/crm_PublicOrFilterBranch",
+            "AND": "#/components/schemas/crm_PublicAndFilterBranch",
+            "NOT_ALL": "#/components/schemas/crm_PublicNotAllFilterBranch",
+            "NOT_ANY": "#/components/schemas/crm_PublicNotAnyFilterBranch",
+            "RESTRICTED": "#/components/schemas/crm_PublicRestrictedFilterBranch",
+            "UNIFIED_EVENTS": "#/components/schemas/crm_PublicUnifiedEventsFilterBranch",
+            "ASSOCIATION": "#/components/schemas/crm_PublicAssociationFilterBranch",
+            "PublicOrFilterBranch": "#/components/schemas/crm_PublicOrFilterBranch",
+            "PublicAndFilterBranch": "#/components/schemas/crm_PublicAndFilterBranch",
+            "PublicNotAllFilterBranch": "#/components/schemas/crm_PublicNotAllFilterBranch",
+            "PublicNotAnyFilterBranch": "#/components/schemas/crm_PublicNotAnyFilterBranch",
+            "PublicRestrictedFilterBranch": "#/components/schemas/crm_PublicRestrictedFilterBranch",
+            "PublicUnifiedEventsFilterBranch": "#/components/schemas/crm_PublicUnifiedEventsFilterBranch",
+            "PublicAssociationFilterBranch": "#/components/schemas/crm_PublicAssociationFilterBranch"
+          }
+        },
+        "example": null
+      },
       "crm_PublicAdsTimeFilterPruningRefineBy": {
         "oneOf": [
           {
@@ -559198,31 +559602,6 @@
         },
         "description": "Context about the error condition. It is an object where each key is a string and each value is an array of strings, providing additional information about the error.",
         "example": "{missingScopes=[scope1, scope2]}"
-      },
-      "PatchPublicCrmObjectTagRequestColorProperty": {
-        "type": "object",
-        "description": "An object representing the new color for the CRM object tag.",
-        "example": null
-      },
-      "PatchPublicCrmObjectTagRequestDescriptionProperty": {
-        "type": "object",
-        "description": "An object representing the new description for the CRM object tag.",
-        "example": null
-      },
-      "PatchPublicCrmObjectTagRequestFilterBranchProperty": {
-        "type": "object",
-        "description": "An object representing the new filter branch for the CRM object tag.",
-        "example": null
-      },
-      "PatchPublicCrmObjectTagRequestFilterPipelineIdsProperty": {
-        "type": "object",
-        "description": "An object representing the new set of pipeline IDs associated with the CRM object tag.",
-        "example": null
-      },
-      "PatchPublicCrmObjectTagRequestNameProperty": {
-        "type": "object",
-        "description": "An object representing the new name for the CRM object tag.",
-        "example": null
       },
       "crm_AbsoluteComparativeType": {
         "enum": [
@@ -587499,7 +587878,7 @@
         },
         "example": null
       },
-      "crm_object_schemas_CollectionResponseObjectSchemaNoPaging": {
+      "CollectionResponseObjectSchemaMarch2027NoPaging": {
         "required": [
           "results"
         ],
@@ -587508,9 +587887,8 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/crm_object_schemas_ObjectSchema"
+              "$ref": "#/components/schemas/ObjectSchemaMarch2027"
             },
-            "description": "An array of object schemas, each represented by an ObjectSchema. This property contains the list of schemas returned by the API call.",
             "example": null
           }
         },
@@ -587853,6 +588231,127 @@
           "shouldCreateSameObjectAssociation": {
             "type": "boolean",
             "description": "A boolean indicating whether associations should be created between objects of the same type.",
+            "example": null
+          }
+        },
+        "example": null
+      },
+      "ObjectSchemaMarch2027": {
+        "required": [
+          "allowsSensitiveProperties",
+          "archived",
+          "associations",
+          "fullyQualifiedName",
+          "id",
+          "labels",
+          "name",
+          "objectTypeId",
+          "properties",
+          "requiredProperties",
+          "searchableProperties",
+          "secondaryDisplayProperties"
+        ],
+        "type": "object",
+        "properties": {
+          "allowsSensitiveProperties": {
+            "type": "boolean",
+            "example": null
+          },
+          "archived": {
+            "type": "boolean",
+            "example": null
+          },
+          "associations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/crm_object_schemas_AssociationDefinition"
+            },
+            "example": null
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time",
+            "example": null
+          },
+          "createdByUserId": {
+            "type": "integer",
+            "format": "int32",
+            "example": null
+          },
+          "description": {
+            "type": "string",
+            "example": null
+          },
+          "effectiveRequiredProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "example": null
+            },
+            "example": null
+          },
+          "fullyQualifiedName": {
+            "type": "string",
+            "example": null
+          },
+          "id": {
+            "type": "string",
+            "example": null
+          },
+          "labels": {
+            "$ref": "#/components/schemas/crm_object_schemas_ObjectTypeDefinitionLabels"
+          },
+          "name": {
+            "type": "string",
+            "example": null
+          },
+          "objectTypeId": {
+            "type": "string",
+            "example": null
+          },
+          "primaryDisplayProperty": {
+            "type": "string",
+            "example": null
+          },
+          "properties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/crm_object_schemas_Property"
+            },
+            "example": null
+          },
+          "requiredProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "example": null
+            },
+            "example": null
+          },
+          "searchableProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "example": null
+            },
+            "example": null
+          },
+          "secondaryDisplayProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "example": null
+            },
+            "example": null
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time",
+            "example": null
+          },
+          "updatedByUserId": {
+            "type": "integer",
+            "format": "int32",
             "example": null
           }
         },
@@ -631789,6 +632288,7 @@
           "COMPANY_FAMILIES",
           "COMPANY_INSIGHTS",
           "CONNECTED_ACCOUNT",
+          "CONTACT_WATERFALL",
           "CONTACTS",
           "CONTACTS_WEB",
           "CONTENT_MEMBERSHIP",
@@ -632014,6 +632514,10 @@
             {
               "value": "CONNECTED_ACCOUNT",
               "name": "ConnectedAccount"
+            },
+            {
+              "value": "CONTACT_WATERFALL",
+              "name": "ContactWaterfall"
             },
             {
               "value": "CONTACTS",
@@ -646227,17 +646731,17 @@
         "example": null
       },
       "TeamUpdateRequest": {
-        "required": [
-          "name",
-          "parentTeamId"
-        ],
         "type": "object",
         "properties": {
           "name": {
-            "$ref": "#/components/schemas/TeamUpdateRequestNameProperty"
+            "type": "string",
+            "description": "An object representing the new name for the team.",
+            "example": null
           },
           "parentTeamId": {
-            "$ref": "#/components/schemas/TeamUpdateRequestParentTeamIdProperty"
+            "type": "string",
+            "description": "An object representing the ID of the parent team to which this team will be associated.",
+            "example": null
           }
         },
         "example": null
@@ -646311,16 +646815,6 @@
       "settings_StandardErrorSubCategoryProperty_2": {
         "type": "object",
         "description": "An object providing more specific details about the error category.",
-        "example": null
-      },
-      "TeamUpdateRequestNameProperty": {
-        "type": "object",
-        "description": "An object representing the new name for the team.",
-        "example": null
-      },
-      "TeamUpdateRequestParentTeamIdProperty": {
-        "type": "object",
-        "description": "An object representing the ID of the parent team to which this team will be associated.",
         "example": null
       },
       "BatchResponseTeamMemberResponseStatus": {
@@ -655771,12 +656265,12 @@
             "authorizationUrl": "https://app.hubspot.com/oauth/authorize",
             "tokenUrl": "https://api.hubapi.com/oauth/v1/token",
             "scopes": {
-              "content": ""
+              "cms.site_search.read": ""
             }
           }
         },
         "x-hubspot-app-availability": {
-          "content": {
+          "cms.site_search.read": {
             "portal": [
               "public",
               "private"
@@ -667220,6 +667714,12 @@
               "crm.objects.custom.sensitive.read.v2": "",
               "crm.objects.custom.sensitive.write.v2": "",
               "crm.objects.custom.write": "",
+              "crm.objects.deal_plan_milestones.read": "",
+              "crm.objects.deal_plan_milestones.write": "",
+              "crm.objects.deal_plans.read": "",
+              "crm.objects.deal_plans.write": "",
+              "crm.objects.deal_splits.read": "",
+              "crm.objects.deal_splits.write": "",
               "crm.objects.deals.highly_sensitive.read.v2": "",
               "crm.objects.deals.highly_sensitive.write.v2": "",
               "crm.objects.deals.read": "",
@@ -667258,6 +667758,7 @@
               "crm.objects.projects.sensitive.read": "",
               "crm.objects.projects.sensitive.write": "",
               "crm.objects.projects.write": "",
+              "crm.objects.quote_templates.read": "",
               "crm.objects.quotes.read": "",
               "crm.objects.quotes.write": "",
               "crm.objects.services.read": "",
@@ -667277,9 +667778,7 @@
               "e-commerce": "",
               "media_bridge.read": "",
               "oauth": "",
-              "revenue.contracts.read": "",
-              "tickets.highly_sensitive.v2": "",
-              "tickets.sensitive.v2": ""
+              "revenue.contracts.read": ""
             }
           }
         },
@@ -667557,6 +668056,64 @@
               "private"
             ],
             "developer": true
+          },
+          "crm.objects.deal_plan_milestones.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_plan_milestones.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_plans.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_plans.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_splits.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_splits.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
           },
           "crm.objects.deals.highly_sensitive.read.v2": {
             "portal": [
@@ -667912,6 +668469,17 @@
             ],
             "developer": false
           },
+          "crm.objects.quote_templates.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
           "crm.objects.quotes.read": {
             "portal": [
               "public",
@@ -667989,6 +668557,10 @@
             "developer": false
           },
           "crm.objects.tickets.highly_sensitive.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public",
               "private"
@@ -667996,6 +668568,10 @@
             "developer": false
           },
           "crm.objects.tickets.highly_sensitive.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public",
               "private"
@@ -668014,6 +668590,10 @@
             "developer": false
           },
           "crm.objects.tickets.sensitive.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public",
               "private"
@@ -668021,6 +668601,10 @@
             "developer": false
           },
           "crm.objects.tickets.sensitive.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public",
               "private"
@@ -668080,18 +668664,6 @@
           "revenue.contracts.read": {
             "portal": [
               "public",
-              "private"
-            ],
-            "developer": false
-          },
-          "tickets.highly_sensitive.v2": {
-            "portal": [
-              "private"
-            ],
-            "developer": false
-          },
-          "tickets.sensitive.v2": {
-            "portal": [
               "private"
             ],
             "developer": false
@@ -690264,6 +690836,10 @@
               "crm.objects.custom.sensitive.read.v2": "",
               "crm.objects.custom.sensitive.write.v2": "",
               "crm.objects.custom.write": "",
+              "crm.objects.deal_plan_milestones.read": "",
+              "crm.objects.deal_plan_milestones.write": "",
+              "crm.objects.deal_plans.read": "",
+              "crm.objects.deal_plans.write": "",
               "crm.objects.deal_splits.read": "",
               "crm.objects.deal_splits.write": "",
               "crm.objects.deals.highly_sensitive.read.v2": "",
@@ -690602,6 +691178,50 @@
               "private"
             ],
             "developer": true
+          },
+          "crm.objects.deal_plan_milestones.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_plan_milestones.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_plans.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "crm.objects.deal_plans.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
           },
           "crm.objects.deal_splits.read": {
             "portal": [
@@ -797107,31 +797727,6 @@
             "description": "Context about the error condition. It is an object where each key is a string and each value is an array of strings, providing additional information about the error.",
             "example": "{missingScopes=[scope1, scope2]}"
           },
-          "PatchPublicCrmObjectTagRequestColor": {
-            "type": "object",
-            "description": "An object representing the new color for the CRM object tag.",
-            "example": null
-          },
-          "PatchPublicCrmObjectTagRequestDescription": {
-            "type": "object",
-            "description": "An object representing the new description for the CRM object tag.",
-            "example": null
-          },
-          "PatchPublicCrmObjectTagRequestFilterBranch": {
-            "type": "object",
-            "description": "An object representing the new filter branch for the CRM object tag.",
-            "example": null
-          },
-          "PatchPublicCrmObjectTagRequestFilterPipelineIds": {
-            "type": "object",
-            "description": "An object representing the new set of pipeline IDs associated with the CRM object tag.",
-            "example": null
-          },
-          "PatchPublicCrmObjectTagRequestName": {
-            "type": "object",
-            "description": "An object representing the new name for the CRM object tag.",
-            "example": null
-          },
           "ExamplePayload": {
             "type": "object",
             "description": "Placeholder schema for path example refs"
@@ -806198,16 +806793,6 @@
           "StandardErrorSubCategory": {
             "type": "object",
             "description": "An object providing more specific details about the error category.",
-            "example": null
-          },
-          "TeamUpdateRequestName": {
-            "type": "object",
-            "description": "An object representing the new name for the team.",
-            "example": null
-          },
-          "TeamUpdateRequestParentTeamId": {
-            "type": "object",
-            "description": "An object representing the ID of the parent team to which this team will be associated.",
             "example": null
           },
           "ExamplePayload": {
