@@ -64,5 +64,9 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         GdprDelete,
         #pragma warning restore CS1591
+        [EnumMember(Value = "OCCURRED")]
+        #pragma warning disable CS1591
+        Occurred,
+        #pragma warning restore CS1591
     }
 }

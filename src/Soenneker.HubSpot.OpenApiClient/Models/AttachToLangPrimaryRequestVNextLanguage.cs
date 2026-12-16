@@ -671,6 +671,10 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         EnBe,
         #pragma warning restore CS1591
+        [EnumMember(Value = "en-bg")]
+        #pragma warning disable CS1591
+        EnBg,
+        #pragma warning restore CS1591
         [EnumMember(Value = "en-bi")]
         #pragma warning disable CS1591
         EnBi,
@@ -1701,7 +1705,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning restore CS1591
         [EnumMember(Value = "he-il")]
         #pragma warning disable CS1591
-        HeIl1,
+        HeIl,
         #pragma warning restore CS1591
         [EnumMember(Value = "hi")]
         #pragma warning disable CS1591
@@ -3457,7 +3461,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning restore CS1591
         [EnumMember(Value = "yi")]
         #pragma warning disable CS1591
-        Yi1,
+        Yi,
         #pragma warning restore CS1591
         [EnumMember(Value = "yi-001")]
         #pragma warning disable CS1591
