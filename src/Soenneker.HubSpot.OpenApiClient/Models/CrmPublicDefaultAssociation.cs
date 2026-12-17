@@ -31,32 +31,32 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <summary>Defines the type, direction, and details of the relationship between two CRM objects.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37? AssociationSpec { get => _explicitNullValueAssociationSpec; set { _explicitNullValueAssociationSpec = value; AdditionalData?.Remove("associationSpec"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("associationSpec"); else _explicitNullProperties?.Remove("associationSpec"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37? _explicitNullValueAssociationSpec = default!;
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36? AssociationSpec { get => _explicitNullValueAssociationSpec; set { _explicitNullValueAssociationSpec = value; AdditionalData?.Remove("associationSpec"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("associationSpec"); else _explicitNullProperties?.Remove("associationSpec"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36? _explicitNullValueAssociationSpec = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37 AssociationSpec { get => _explicitNullValueAssociationSpec; set { _explicitNullValueAssociationSpec = value; AdditionalData?.Remove("associationSpec"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("associationSpec"); else _explicitNullProperties?.Remove("associationSpec"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37 _explicitNullValueAssociationSpec = default!;
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36 AssociationSpec { get => _explicitNullValueAssociationSpec; set { _explicitNullValueAssociationSpec = value; AdditionalData?.Remove("associationSpec"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("associationSpec"); else _explicitNullProperties?.Remove("associationSpec"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36 _explicitNullValueAssociationSpec = default!;
 #endif
         /// <summary>Contains the Id of a Public Object</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36? From { get => _explicitNullValueFrom; set { _explicitNullValueFrom = value; AdditionalData?.Remove("from"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("from"); else _explicitNullProperties?.Remove("from"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36? _explicitNullValueFrom = default!;
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35? From { get => _explicitNullValueFrom; set { _explicitNullValueFrom = value; AdditionalData?.Remove("from"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("from"); else _explicitNullProperties?.Remove("from"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35? _explicitNullValueFrom = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36 From { get => _explicitNullValueFrom; set { _explicitNullValueFrom = value; AdditionalData?.Remove("from"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("from"); else _explicitNullProperties?.Remove("from"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36 _explicitNullValueFrom = default!;
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35 From { get => _explicitNullValueFrom; set { _explicitNullValueFrom = value; AdditionalData?.Remove("from"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("from"); else _explicitNullProperties?.Remove("from"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35 _explicitNullValueFrom = default!;
 #endif
         /// <summary>Contains the Id of a Public Object</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36? To { get => _explicitNullValueTo; set { _explicitNullValueTo = value; AdditionalData?.Remove("to"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("to"); else _explicitNullProperties?.Remove("to"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36? _explicitNullValueTo = default!;
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35? To { get => _explicitNullValueTo; set { _explicitNullValueTo = value; AdditionalData?.Remove("to"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("to"); else _explicitNullProperties?.Remove("to"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35? _explicitNullValueTo = default!;
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36 To { get => _explicitNullValueTo; set { _explicitNullValueTo = value; AdditionalData?.Remove("to"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("to"); else _explicitNullProperties?.Remove("to"); } }
-        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36 _explicitNullValueTo = default!;
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35 To { get => _explicitNullValueTo; set { _explicitNullValueTo = value; AdditionalData?.Remove("to"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("to"); else _explicitNullProperties?.Remove("to"); } }
+        private global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35 _explicitNullValueTo = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicDefaultAssociation"/> and sets the default values.
@@ -83,9 +83,9 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "associationSpec", n => { AssociationSpec = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37>(global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37.CreateFromDiscriminatorValue); } },
-                { "from", n => { From = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36>(global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36.CreateFromDiscriminatorValue); } },
-                { "to", n => { To = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36>(global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36.CreateFromDiscriminatorValue); } },
+                { "associationSpec", n => { AssociationSpec = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36>(global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36.CreateFromDiscriminatorValue); } },
+                { "from", n => { From = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35>(global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35.CreateFromDiscriminatorValue); } },
+                { "to", n => { To = n.GetObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35>(global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -95,9 +95,9 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec37>("associationSpec", AssociationSpec);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36>("from", From);
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId36>("to", To);
+            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpec36>("associationSpec", AssociationSpec);
+            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35>("from", From);
+            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmPublicObjectId35>("to", To);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

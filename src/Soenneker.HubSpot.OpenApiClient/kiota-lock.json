@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "F7ADD43075BBB8F741C88EB67AA95F44B09DA251093CD4966C552B3AE3D5E46EF572AB9FD122FB0FDF223C6E7A67CA350BE5FEE4413245F7D521CAA8CE898F33",
+  "descriptionHash": "1C6DDD4ABE479DFC738F1B3F5042975487B6952B545D237025C190F524F5AD6C87FA8EBDAB49299ED867F4448023797A73D91A602FE77CC75E1538453BB666F7",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "HubSpotOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.HubSpot.OpenApiClient",

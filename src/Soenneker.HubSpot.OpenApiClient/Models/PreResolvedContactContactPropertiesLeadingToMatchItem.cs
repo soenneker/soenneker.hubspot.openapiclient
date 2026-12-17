@@ -804,6 +804,18 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         HsLanguage,
         #pragma warning restore CS1591
+        [EnumMember(Value = "hs_last_contacted_phone_number")]
+        #pragma warning disable CS1591
+        HsLastContactedPhoneNumber,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "hs_last_contacted_phone_number_nickname")]
+        #pragma warning disable CS1591
+        HsLastContactedPhoneNumberNickname,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "hs_last_contacted_phone_number_timestamp")]
+        #pragma warning disable CS1591
+        HsLastContactedPhoneNumberTimestamp,
+        #pragma warning restore CS1591
         [EnumMember(Value = "hs_last_metered_enrichment_timestamp")]
         #pragma warning disable CS1591
         HsLastMeteredEnrichmentTimestamp,

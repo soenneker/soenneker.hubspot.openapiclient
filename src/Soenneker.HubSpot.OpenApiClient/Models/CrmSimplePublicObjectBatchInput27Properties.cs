@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HubSpot.OpenApiClient.Models
 {
     /// <summary>
-    /// An object containing key-value pairs where each key is a property name and each value is the property&apos;s value. This is used to define the attributes of the CRM objects in the batch.
+    /// An object containing key-value pairs where keys are property names and values are the corresponding property values. Each value is expected to be a string.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CrmSimplePublicObjectBatchInput27Properties : IAdditionalDataHolder, IParsable

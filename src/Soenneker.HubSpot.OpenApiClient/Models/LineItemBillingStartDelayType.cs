@@ -19,5 +19,9 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         HsRecurringBillingStartDate,
         #pragma warning restore CS1591
+        [EnumMember(Value = "MILESTONE_BASED")]
+        #pragma warning disable CS1591
+        MilestoneBased,
+        #pragma warning restore CS1591
     }
 }

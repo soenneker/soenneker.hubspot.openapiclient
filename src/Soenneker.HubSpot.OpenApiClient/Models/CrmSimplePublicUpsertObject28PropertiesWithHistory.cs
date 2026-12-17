@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HubSpot.OpenApiClient.Models
 {
     /// <summary>
-    /// An object containing property names mapped to arrays of their historical values, each represented by a ValueWithTimestamp object.
+    /// A map of property names to their values, including the history of previous values, for the CRM object.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CrmSimplePublicUpsertObject28PropertiesWithHistory : IAdditionalDataHolder, IParsable

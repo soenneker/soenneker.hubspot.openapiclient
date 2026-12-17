@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HubSpot.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject27"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors26"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject26"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors25"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PostCrmObjects202609ProductsBatchUpsertCrmObjects202609BetaObjectTypeBatchUpsertSuccessResponse : IComposedTypeWrapper, IParsable
@@ -18,21 +18,21 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         public global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode UnrecognizedValue { get; set; } = null!;
         public global::System.Collections.Generic.IDictionary<string, object> AdditionalData { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
 
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject27"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject26"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject27? CrmBatchResponseSimplePublicUpsertObject27 { get; set; }
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject26? CrmBatchResponseSimplePublicUpsertObject26 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject27 CrmBatchResponseSimplePublicUpsertObject27 { get; set; }
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject26 CrmBatchResponseSimplePublicUpsertObject26 { get; set; }
 #endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors26"/></summary>
+        /// <summary>Composed type representation for type <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors25"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors26? CrmBatchResponseSimplePublicUpsertObjectWithErrors26 { get; set; }
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors25? CrmBatchResponseSimplePublicUpsertObjectWithErrors25 { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors26 CrmBatchResponseSimplePublicUpsertObjectWithErrors26 { get; set; }
+        public global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors25 CrmBatchResponseSimplePublicUpsertObjectWithErrors25 { get; set; }
 #endif
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
@@ -47,16 +47,16 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
             
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema26003(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema26641(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25940(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema26558(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.CrmBatchResponseSimplePublicUpsertObject27 == null && result.CrmBatchResponseSimplePublicUpsertObjectWithErrors26 == null;
-            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.CrmBatchResponseSimplePublicUpsertObject27 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject27(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.CrmBatchResponseSimplePublicUpsertObjectWithErrors26 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors26(), parseNode);
-            if (result.CrmBatchResponseSimplePublicUpsertObject27 == null && result.CrmBatchResponseSimplePublicUpsertObjectWithErrors26 == null) result.UnrecognizedValue = unionPayload;
+            bool noSelectedUnionBranch = result.CrmBatchResponseSimplePublicUpsertObject26 == null && result.CrmBatchResponseSimplePublicUpsertObjectWithErrors25 == null;
+            if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.CrmBatchResponseSimplePublicUpsertObject26 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject26(), parseNode);
+            if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.CrmBatchResponseSimplePublicUpsertObjectWithErrors25 = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObjectWithErrors25(), parseNode);
+            if (result.CrmBatchResponseSimplePublicUpsertObject26 == null && result.CrmBatchResponseSimplePublicUpsertObjectWithErrors25 == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -67,9 +67,9 @@ return result;
         {
             if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawFields) { var fields = new global::System.Collections.Generic.Dictionary<string, global::System.Action<IParseNode>>(); foreach (var entry in rawFields.GetValue()) fields[entry.Key] = _ => { }; return fields; }
 
-            if(CrmBatchResponseSimplePublicUpsertObject27 != null || CrmBatchResponseSimplePublicUpsertObjectWithErrors26 != null)
+            if(CrmBatchResponseSimplePublicUpsertObject26 != null || CrmBatchResponseSimplePublicUpsertObjectWithErrors25 != null)
             {
-                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(CrmBatchResponseSimplePublicUpsertObject27, CrmBatchResponseSimplePublicUpsertObjectWithErrors26);
+                return ParseNodeHelper.MergeDeserializersForIntersectionWrapper(CrmBatchResponseSimplePublicUpsertObject26, CrmBatchResponseSimplePublicUpsertObjectWithErrors25);
             }
             return new Dictionary<string, Action<IParseNode>>();
         }
@@ -80,15 +80,15 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (CrmBatchResponseSimplePublicUpsertObject27 == null && CrmBatchResponseSimplePublicUpsertObjectWithErrors26 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (CrmBatchResponseSimplePublicUpsertObject26 == null && CrmBatchResponseSimplePublicUpsertObjectWithErrors25 == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
-            if (CrmBatchResponseSimplePublicUpsertObject27 != null) selectedUnionBranches++;
-            if (CrmBatchResponseSimplePublicUpsertObjectWithErrors26 != null) selectedUnionBranches++;
-            if (CrmBatchResponseSimplePublicUpsertObject27 != null && selectedUnionBranches == 1) { if (CrmBatchResponseSimplePublicUpsertObject27 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmBatchResponseSimplePublicUpsertObject27); return; }
-            if (CrmBatchResponseSimplePublicUpsertObjectWithErrors26 != null && selectedUnionBranches == 1) { if (CrmBatchResponseSimplePublicUpsertObjectWithErrors26 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmBatchResponseSimplePublicUpsertObjectWithErrors26); return; }
+            if (CrmBatchResponseSimplePublicUpsertObject26 != null) selectedUnionBranches++;
+            if (CrmBatchResponseSimplePublicUpsertObjectWithErrors25 != null) selectedUnionBranches++;
+            if (CrmBatchResponseSimplePublicUpsertObject26 != null && selectedUnionBranches == 1) { if (CrmBatchResponseSimplePublicUpsertObject26 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmBatchResponseSimplePublicUpsertObject26); return; }
+            if (CrmBatchResponseSimplePublicUpsertObjectWithErrors25 != null && selectedUnionBranches == 1) { if (CrmBatchResponseSimplePublicUpsertObjectWithErrors25 is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CrmBatchResponseSimplePublicUpsertObjectWithErrors25); return; }
 
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject27>(null, CrmBatchResponseSimplePublicUpsertObject27, CrmBatchResponseSimplePublicUpsertObjectWithErrors26);
+            writer.WriteObjectValue<global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicUpsertObject26>(null, CrmBatchResponseSimplePublicUpsertObject26, CrmBatchResponseSimplePublicUpsertObjectWithErrors25);
         }
     }
 }

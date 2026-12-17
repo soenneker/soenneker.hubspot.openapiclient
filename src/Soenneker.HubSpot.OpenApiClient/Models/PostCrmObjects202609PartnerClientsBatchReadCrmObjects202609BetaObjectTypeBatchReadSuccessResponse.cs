@@ -11,7 +11,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
     /// Composed type wrapper for classes <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicObject24"/>, <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CrmBatchResponseSimplePublicObjectWithErrors23"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public partial class PostCrmObjects202609PartnerClientsBatchCreateCrmObjects202609BetaObjectTypeBatchCreateSuccessResponse : IComposedTypeWrapper, IParsable
+    public partial class PostCrmObjects202609PartnerClientsBatchReadCrmObjects202609BetaObjectTypeBatchReadSuccessResponse : IComposedTypeWrapper, IParsable
     , global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder {
         // Preserve ambiguous union payloads without inventing a discriminator.
         /// <summary>The complete payload when no unique typed union branch can be selected.</summary>
@@ -37,17 +37,17 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.PostCrmObjects202609PartnerClientsBatchCreateCrmObjects202609BetaObjectTypeBatchCreateSuccessResponse"/></returns>
+        /// <returns>A <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.PostCrmObjects202609PartnerClientsBatchReadCrmObjects202609BetaObjectTypeBatchReadSuccessResponse"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Soenneker.HubSpot.OpenApiClient.Models.PostCrmObjects202609PartnerClientsBatchCreateCrmObjects202609BetaObjectTypeBatchCreateSuccessResponse CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Soenneker.HubSpot.OpenApiClient.Models.PostCrmObjects202609PartnerClientsBatchReadCrmObjects202609BetaObjectTypeBatchReadSuccessResponse CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            var result = new global::Soenneker.HubSpot.OpenApiClient.Models.PostCrmObjects202609PartnerClientsBatchCreateCrmObjects202609BetaObjectTypeBatchCreateSuccessResponse();
+            var result = new global::Soenneker.HubSpot.OpenApiClient.Models.PostCrmObjects202609PartnerClientsBatchReadCrmObjects202609BetaObjectTypeBatchReadSuccessResponse();
             
             
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema24692(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25321(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema24640(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25269(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
             int matchingUnionBranches = 0;

@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HubSpot.OpenApiClient.Models
 {
     /// <summary>
-    /// A map of property names to their values, representing the attributes of the CRM object to be created. Each property is a string.
+    /// An object containing key-value pairs where keys are property names and values are the property values. These properties define the characteristics of the CRM object being created.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CrmSimplePublicObjectInputForCreate24Properties : IAdditionalDataHolder, IParsable
