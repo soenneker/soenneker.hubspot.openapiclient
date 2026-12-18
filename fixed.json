@@ -228965,6 +228965,11 @@
           },
           {
             "crm_oauth2_40": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
               "crm.objects.quotes.read"
             ]
           },
@@ -229166,6 +229171,11 @@
           {
             "crm_oauth2_40": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -229849,6 +229859,11 @@
           },
           {
             "crm_oauth2_40": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
               "crm.objects.quotes.read"
             ]
           },
@@ -230050,6 +230065,11 @@
           {
             "crm_oauth2_40": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -231170,6 +231190,11 @@
           },
           {
             "crm_oauth2_40": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
               "crm.objects.quotes.read"
             ]
           },
@@ -231371,6 +231396,11 @@
           {
             "crm_oauth2_40": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -231823,6 +231853,11 @@
           },
           {
             "crm_oauth2_40": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
               "crm.objects.quotes.read"
             ]
           },
@@ -232024,6 +232059,11 @@
           {
             "crm_oauth2_40": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -232727,6 +232767,11 @@
           },
           {
             "crm_oauth2_40": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
               "crm.objects.quotes.read"
             ]
           },
@@ -232928,6 +232973,11 @@
           {
             "crm_oauth2_40": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -234037,6 +234087,11 @@
           },
           {
             "crm_oauth2_40": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
               "crm.objects.quotes.read"
             ]
           },
@@ -234238,6 +234293,11 @@
           {
             "crm_oauth2_40": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_40": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -262328,6 +262388,11 @@
           },
           {
             "crm_oauth2_47": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_47": [
               "crm.objects.quotes.read"
             ]
           },
@@ -262529,6 +262594,11 @@
           {
             "crm_oauth2_47": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_47": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -262978,6 +263048,11 @@
           },
           {
             "crm_oauth2_47": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_47": [
               "crm.objects.quotes.read"
             ]
           },
@@ -263179,6 +263254,11 @@
           {
             "crm_oauth2_47": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_47": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -263637,6 +263717,11 @@
           },
           {
             "crm_oauth2_47": [
+              "commerce.quotes.rules.write"
+            ]
+          },
+          {
+            "crm_oauth2_47": [
               "crm.objects.quotes.read"
             ]
           },
@@ -263838,6 +263923,11 @@
           {
             "crm_oauth2_47": [
               "crm.objects.calls.write"
+            ]
+          },
+          {
+            "crm_oauth2_47": [
+              "commerce.quotes.rules.read"
             ]
           },
           {
@@ -313573,6 +313663,66 @@
         ]
       }
     },
+    "/files/2026-09/folders/update/async/tasks/{taskId}/status": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "Retrieve async folder status",
+        "description": "Retrieve the status of an asynchronous folder update task in the HubSpot File Manager. This endpoint allows you to check the progress or completion status of a folder update operation by providing the task ID. This endpoint is deprecated.",
+        "operationId": "FilesGetFiles202609FoldersUpdateAsyncTasksTaskIdStatus",
+        "parameters": [
+          {
+            "name": "taskId",
+            "in": "path",
+            "description": "The unique identifier of the asynchronous task whose status is being retrieved.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FolderActionResponse"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/files_Error"
+          }
+        },
+        "security": [
+          {
+            "files_oauth2": [
+              "files.ui_hidden.write"
+            ]
+          },
+          {
+            "files_oauth2": [
+              "files"
+            ]
+          },
+          {
+            "files_oauth2": [
+              "files.write"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
     "/files/2026-09/folders/{folderId}": {
       "get": {
         "tags": [
@@ -316006,11 +316156,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -316099,11 +316244,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -316196,11 +316336,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -316259,11 +316394,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -316357,11 +316487,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -316454,11 +316579,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -316578,11 +316698,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -316641,11 +316756,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -316724,11 +316834,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -316848,11 +316953,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -316912,11 +317012,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -316987,11 +317082,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -317043,11 +317133,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -317187,11 +317272,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -317262,11 +317342,6 @@
             "marketing_oauth2_2": [
               "marketplace_validation"
             ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -317328,11 +317403,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -317404,11 +317474,6 @@
           {
             "marketing_oauth2_2": [
               "marketplace_validation"
-            ]
-          },
-          {
-            "marketing_oauth2_2": [
-              "content"
             ]
           }
         ],
@@ -590957,6 +591022,64 @@
         },
         "example": null
       },
+      "FolderActionResponse": {
+        "required": [
+          "completedAt",
+          "startedAt",
+          "status",
+          "taskId"
+        ],
+        "type": "object",
+        "properties": {
+          "completedAt": {
+            "type": "string",
+            "description": "The date and time when the folder action was completed, in ISO 8601 format.",
+            "format": "date-time",
+            "example": null
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FilesStandardError"
+            },
+            "description": "An array of StandardError objects detailing any errors that occurred during the folder action.",
+            "example": null
+          },
+          "links": {
+            "$ref": "#/components/schemas/FolderActionResponseLinks"
+          },
+          "numErrors": {
+            "type": "integer",
+            "description": "The number of errors that occurred during the folder action.",
+            "format": "int32",
+            "example": null
+          },
+          "requestedAt": {
+            "type": "string",
+            "description": "The date and time when the folder action was requested, in ISO 8601 format.",
+            "format": "date-time",
+            "example": null
+          },
+          "result": {
+            "$ref": "#/components/schemas/Folder"
+          },
+          "startedAt": {
+            "type": "string",
+            "description": "The date and time when the folder action started, in ISO 8601 format.",
+            "format": "date-time",
+            "example": null
+          },
+          "status": {
+            "$ref": "#/components/schemas/FolderActionResponseStatus"
+          },
+          "taskId": {
+            "type": "string",
+            "description": "The unique identifier for the folder action task.",
+            "example": null
+          }
+        },
+        "example": null
+      },
       "FolderInput": {
         "required": [
           "name"
@@ -591509,6 +591632,39 @@
             {
               "value": "SENSITIVE",
               "name": "Sensitive"
+            }
+          ]
+        }
+      },
+      "FolderActionResponseStatus": {
+        "enum": [
+          "CANCELED",
+          "COMPLETE",
+          "PENDING",
+          "PROCESSING"
+        ],
+        "type": "string",
+        "description": "The current status of the folder action. Valid values include \u0027PENDING\u0027, \u0027PROCESSING\u0027, \u0027CANCELED\u0027, and \u0027COMPLETE\u0027.",
+        "example": null,
+        "x-ms-enum": {
+          "name": "FolderActionResponseStatus",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "CANCELED",
+              "name": "Canceled"
+            },
+            {
+              "value": "COMPLETE",
+              "name": "Complete"
+            },
+            {
+              "value": "PENDING",
+              "name": "Pending"
+            },
+            {
+              "value": "PROCESSING",
+              "name": "Processing"
             }
           ]
         }
@@ -600859,6 +601015,7 @@
           "podcast_instance_layout",
           "podcast_listing",
           "portal_content",
+          "portal_space",
           "resubscribe_confirmation_email",
           "resubscribe_email",
           "rss_to_email",
@@ -601130,6 +601287,10 @@
             {
               "value": "portal_content",
               "name": "PortalContent"
+            },
+            {
+              "value": "portal_space",
+              "name": "PortalSpace"
             },
             {
               "value": "resubscribe_confirmation_email",
@@ -605908,6 +606069,7 @@
           "podcast_instance_layout",
           "podcast_listing",
           "portal_content",
+          "portal_space",
           "resubscribe_confirmation_email",
           "resubscribe_email",
           "rss_to_email",
@@ -606179,6 +606341,10 @@
             {
               "value": "portal_content",
               "name": "PortalContent"
+            },
+            {
+              "value": "portal_space",
+              "name": "PortalSpace"
             },
             {
               "value": "resubscribe_confirmation_email",
@@ -646718,6 +646884,15 @@
         "description": "A map of link names to associated URIs, providing additional information about the file action.",
         "example": null
       },
+      "FolderActionResponseLinks": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string",
+          "example": null
+        },
+        "description": "A map of link names to associated URIs, providing additional information or resources related to the folder action.",
+        "example": null
+      },
       "ImportFromUrlTaskLocatorLinks": {
         "type": "object",
         "additionalProperties": {
@@ -681812,6 +681987,8 @@
             "authorizationUrl": "https://app.hubspot.com/oauth/authorize",
             "tokenUrl": "https://api.hubapi.com/oauth/v1/token",
             "scopes": {
+              "commerce.quotes.rules.read": "",
+              "commerce.quotes.rules.write": "",
               "cpq.price_books.read": "",
               "cpq.price_books.write": "",
               "cpq.quotes.write": "",
@@ -681963,6 +682140,20 @@
           }
         },
         "x-hubspot-app-availability": {
+          "commerce.quotes.rules.read": {
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "commerce.quotes.rules.write": {
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
           "cpq.price_books.read": {
             "portal": [
               "public",
@@ -689764,6 +689955,8 @@
             "authorizationUrl": "https://app.hubspot.com/oauth/authorize",
             "tokenUrl": "https://api.hubapi.com/oauth/v1/token",
             "scopes": {
+              "commerce.quotes.rules.read": "",
+              "commerce.quotes.rules.write": "",
               "cpq.price_books.read": "",
               "cpq.price_books.write": "",
               "cpq.quotes.write": "",
@@ -689915,6 +690108,20 @@
           }
         },
         "x-hubspot-app-availability": {
+          "commerce.quotes.rules.read": {
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "commerce.quotes.rules.write": {
+            "user": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
           "cpq.price_books.read": {
             "portal": [
               "public",
@@ -698269,7 +698476,6 @@
             "authorizationUrl": "https://app.hubspot.com/oauth/authorize",
             "tokenUrl": "https://api.hubapi.com/oauth/v1/token",
             "scopes": {
-              "content": "",
               "marketing-email": "",
               "marketing.email.read": "",
               "marketing.email.write": "",
@@ -698279,13 +698485,6 @@
           }
         },
         "x-hubspot-app-availability": {
-          "content": {
-            "portal": [
-              "public",
-              "private"
-            ],
-            "developer": false
-          },
           "marketing-email": {
             "portal": [
               "public",
@@ -698294,6 +698493,10 @@
             "developer": false
           },
           "marketing.email.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public",
               "private"
@@ -698301,6 +698504,10 @@
             "developer": false
           },
           "marketing.email.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public"
             ],
@@ -799909,6 +800116,15 @@
             "description": "A map of link names to associated URIs, providing additional information about the file action.",
             "example": null
           },
+          "FolderActionResponseLinks": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "example": null
+            },
+            "description": "A map of link names to associated URIs, providing additional information or resources related to the folder action.",
+            "example": null
+          },
           "ImportFromUrlTaskLocatorLinks": {
             "type": "object",
             "additionalProperties": {
@@ -817908,6 +818124,15 @@
         "example": null
       },
       "description": "A map of link names to associated URIs, providing additional information about the file action.",
+      "example": null
+    },
+    "FolderActionResponseLinksProperty": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "example": null
+      },
+      "description": "A map of link names to associated URIs, providing additional information or resources related to the folder action.",
       "example": null
     },
     "ImportFromUrlTaskLocatorLinksProperty": {

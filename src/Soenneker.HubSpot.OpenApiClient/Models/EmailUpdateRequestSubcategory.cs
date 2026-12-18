@@ -255,6 +255,10 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         #pragma warning disable CS1591
         PortalContent,
         #pragma warning restore CS1591
+        [EnumMember(Value = "portal_space")]
+        #pragma warning disable CS1591
+        PortalSpace,
+        #pragma warning restore CS1591
         [EnumMember(Value = "resubscribe_confirmation_email")]
         #pragma warning disable CS1591
         ResubscribeConfirmationEmail,

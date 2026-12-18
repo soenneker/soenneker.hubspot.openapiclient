@@ -5,6 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Item;
 using Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Search;
+using Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Update;
 using Soenneker.HubSpot.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -23,6 +24,11 @@ namespace Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders
         public global::Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Search.SearchRequestBuilder Search
         {
             get => new global::Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Search.SearchRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The update property</summary>
+        public global::Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Update.UpdateRequestBuilder Update
+        {
+            get => new global::Soenneker.HubSpot.OpenApiClient.Files.TwoZeroTwoSixZeroNine.Folders.Update.UpdateRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HubSpot.OpenApiClient.files.TwoZeroTwoSixZeroNine.folders.item collection</summary>
         /// <param name="position">The ID of the folder to retrieve.The path of the folder to retrieve.</param>
