@@ -26,7 +26,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An array of association specifications, each including a label. These define the types of associations between the objects.</summary>
+        /// <summary>An array of association specifications with labels, detailing the types of associations between the objects.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HubSpot.OpenApiClient.Models.CrmAssociationSpecWithLabel17>? AssociationTypes { get => _explicitNullValueAssociationTypes; set { _explicitNullValueAssociationTypes = value; AdditionalData?.Remove("associationTypes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("associationTypes"); else _explicitNullProperties?.Remove("associationTypes"); } }
