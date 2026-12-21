@@ -13927,324 +13927,6 @@
         ]
       }
     },
-    "/cms/blogs/2026-09/authors/cursor": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "List Authors",
-        "description": "Retrieve a list of blog authors using cursor-based pagination. This endpoint allows filtering by creation and update timestamps, sorting, and limiting the number of results per page. It is useful for managing and displaying blog authors in a paginated format.",
-        "operationId": "CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor",
-        "parameters": [
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "archived",
-            "in": "query",
-            "description": "Whether to return only results that have been archived.",
-            "schema": {
-              "type": "boolean",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAfter",
-            "in": "query",
-            "description": "Filter authors created after the specified timestamp. Format must be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAt",
-            "in": "query",
-            "description": "Filter authors by the exact creation timestamp. Format must be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdBefore",
-            "in": "query",
-            "description": "Filter authors created before the specified timestamp. Format must be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "example": null
-            }
-          },
-          {
-            "name": "property",
-            "in": "query",
-            "description": "Specify a property to include in the response.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "sort",
-            "in": "query",
-            "description": "Specify the order in which to sort the results. Accepts an array of fields.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "example": null
-              },
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAfter",
-            "in": "query",
-            "description": "Filter authors updated after the specified timestamp. Format must be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAt",
-            "in": "query",
-            "description": "Filter authors by the exact update timestamp. Format must be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedBefore",
-            "in": "query",
-            "description": "Filter authors updated before the specified timestamp. Format must be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200ResponseSchema"
-                },
-                "examples": {
-                  "example": {
-                    "value": null
-                  }
-                }
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/cms_Error_7"
-          }
-        },
-        "security": [
-          {
-            "cms_oauth2_7": [
-              "cms.blogs.blog_posts.read"
-            ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ]
-      }
-    },
-    "/cms/blogs/2026-09/authors/cursor/query": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "Query authors",
-        "description": "Retrieve a list of blog authors using various filters and sorting options. This endpoint supports pagination and allows filtering by creation and update timestamps. It is useful for fetching specific authors based on their creation or update dates, or for retrieving archived authors.",
-        "operationId": "CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery",
-        "parameters": [
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "archived",
-            "in": "query",
-            "description": "Whether to return only results that have been archived.",
-            "schema": {
-              "type": "boolean",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAfter",
-            "in": "query",
-            "description": "Filter authors created after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAt",
-            "in": "query",
-            "description": "Filter authors by their exact creation date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdBefore",
-            "in": "query",
-            "description": "Filter authors created before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "example": null
-            }
-          },
-          {
-            "name": "property",
-            "in": "query",
-            "description": "Specify which properties of the authors to include in the response.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "sort",
-            "in": "query",
-            "description": "Specify the sorting order for the results. Accepts an array of strings.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "example": null
-              },
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAfter",
-            "in": "query",
-            "description": "Filter authors updated after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAt",
-            "in": "query",
-            "description": "Filter authors by the exact last update date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedBefore",
-            "in": "query",
-            "description": "Filter authors updated before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200ResponseSchema"
-                },
-                "examples": {
-                  "example": {
-                    "value": null
-                  }
-                }
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/cms_Error_7"
-          }
-        },
-        "security": [
-          {
-            "cms_oauth2_7": [
-              "cms.blogs.blog_posts.read"
-            ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ]
-      }
-    },
     "/cms/blogs/2026-09/posts": {
       "get": {
         "tags": [
@@ -14386,11 +14068,6 @@
             "cms_oauth2_7": [
               "cms.blogs.blog_posts.read"
             ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -14468,7 +14145,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -14532,7 +14214,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -14613,7 +14295,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -14692,11 +14379,6 @@
             "cms_oauth2_7": [
               "cms.blogs.blog_posts.read"
             ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -14772,7 +14454,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -14821,325 +14508,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ]
-      }
-    },
-    "/cms/blogs/2026-09/posts/cursor": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "List posts",
-        "description": "Retrieve a list of blog posts with optional filtering and sorting capabilities. This endpoint supports pagination and allows you to specify date ranges for creation and update times, as well as sorting preferences. It is useful for obtaining an overview of blog posts, including archived ones if desired.",
-        "operationId": "CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor",
-        "parameters": [
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "archived",
-            "in": "query",
-            "description": "Whether to return only results that have been archived.",
-            "schema": {
-              "type": "boolean",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAfter",
-            "in": "query",
-            "description": "Filter posts created after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAt",
-            "in": "query",
-            "description": "Filter posts by the exact creation date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdBefore",
-            "in": "query",
-            "description": "Filter posts created before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "example": null
-            }
-          },
-          {
-            "name": "property",
-            "in": "query",
-            "description": "A specific property to include in the response.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "sort",
-            "in": "query",
-            "description": "Specify the sorting order of the results. Accepts an array of field names.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "example": null
-              },
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAfter",
-            "in": "query",
-            "description": "Filter posts updated after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAt",
-            "in": "query",
-            "description": "Filter posts by their last update date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedBefore",
-            "in": "query",
-            "description": "Filter posts updated before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200ResponseSchema"
-                },
-                "examples": {
-                  "example": {
-                    "value": null
-                  }
-                }
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/cms_Error_7"
-          }
-        },
-        "security": [
-          {
-            "cms_oauth2_7": [
-              "cms.blogs.blog_posts.read"
+              "cms.blogs.blog_posts.write"
             ]
           },
           {
             "cms_oauth2_7": [
-              "content"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ]
-      }
-    },
-    "/cms/blogs/2026-09/posts/cursor/query": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "Query Posts",
-        "description": "Retrieve blog posts from the HubSpot CMS using various query parameters to filter and sort the results. This endpoint supports pagination and allows you to specify date ranges for creation and updates, as well as sorting options. It is useful for fetching a list of posts with specific criteria, such as posts created after a certain date or posts that have been archived.",
-        "operationId": "CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery",
-        "parameters": [
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "archived",
-            "in": "query",
-            "description": "Whether to return only results that have been archived.",
-            "schema": {
-              "type": "boolean",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAfter",
-            "in": "query",
-            "description": "Filter posts created after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAt",
-            "in": "query",
-            "description": "Filter posts by their exact creation date. The format is date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdBefore",
-            "in": "query",
-            "description": "Filter posts created before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "example": null
-            }
-          },
-          {
-            "name": "property",
-            "in": "query",
-            "description": "Specify properties to include in the response.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "sort",
-            "in": "query",
-            "description": "Specify the sorting order of the results. Accepts an array of strings.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "example": null
-              },
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAfter",
-            "in": "query",
-            "description": "Filter posts updated after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAt",
-            "in": "query",
-            "description": "Filter posts by their exact update date. The format is date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedBefore",
-            "in": "query",
-            "description": "Filter posts updated before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200ResponseSchema"
-                },
-                "examples": {
-                  "example": {
-                    "value": null
-                  }
-                }
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/cms_Error_7"
-          }
-        },
-        "security": [
-          {
-            "cms_oauth2_7": [
-              "cms.blogs.blog_posts.read"
-            ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15177,7 +14551,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.settings.write"
             ]
           }
         ],
@@ -15226,7 +14600,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.settings.write"
             ]
           }
         ],
@@ -15264,7 +14638,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.settings.write"
             ]
           }
         ],
@@ -15305,7 +14679,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.settings.write"
             ]
           }
         ],
@@ -15343,7 +14717,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.settings.write"
             ]
           }
         ],
@@ -15384,7 +14758,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15454,11 +14828,6 @@
             "cms_oauth2_7": [
               "cms.blogs.blog_posts.read"
             ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -15506,7 +14875,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15574,7 +14943,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15625,11 +14999,6 @@
           {
             "cms_oauth2_7": [
               "cms.blogs.blog_posts.read"
-            ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
             ]
           }
         ],
@@ -15688,7 +15057,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15730,7 +15104,7 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15772,7 +15146,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -15852,11 +15231,6 @@
             "cms_oauth2_7": [
               "cms.blogs.blog_posts.read"
             ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -15917,11 +15291,6 @@
             "cms_oauth2_7": [
               "cms.blogs.blog_posts.read"
             ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
-            ]
           }
         ],
         "servers": [
@@ -15980,7 +15349,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.write"
+            ]
+          },
+          {
+            "cms_oauth2_7": [
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -16041,325 +15415,12 @@
         "security": [
           {
             "cms_oauth2_7": [
-              "content"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ]
-      }
-    },
-    "/cms/blogs/2026-09/tags/cursor": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "List tags",
-        "description": "Retrieve a list of blog tags from your HubSpot account. This endpoint supports filtering by creation and update timestamps, sorting, and pagination. It is useful for managing and organizing tags associated with blog posts.",
-        "operationId": "CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor",
-        "parameters": [
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "archived",
-            "in": "query",
-            "description": "Whether to return only results that have been archived.",
-            "schema": {
-              "type": "boolean",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAfter",
-            "in": "query",
-            "description": "Filter results to include only those created after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAt",
-            "in": "query",
-            "description": "Filter tags by their exact creation timestamp. Format should be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdBefore",
-            "in": "query",
-            "description": "Filter results to include only those created before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "example": null
-            }
-          },
-          {
-            "name": "property",
-            "in": "query",
-            "description": "Specify additional properties to include in the response.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "sort",
-            "in": "query",
-            "description": "Specify the order in which to sort the results. Accepts an array of strings.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "example": null
-              },
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAfter",
-            "in": "query",
-            "description": "Filter results to include only those updated after the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAt",
-            "in": "query",
-            "description": "Filter tags by their exact update timestamp. Format should be date-time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedBefore",
-            "in": "query",
-            "description": "Filter results to include only those updated before the specified date and time.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200ResponseSchema"
-                },
-                "examples": {
-                  "example": {
-                    "value": null
-                  }
-                }
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/cms_Error_7"
-          }
-        },
-        "security": [
-          {
-            "cms_oauth2_7": [
-              "cms.blogs.blog_posts.read"
+              "cms.blogs.blog_posts.write"
             ]
           },
           {
             "cms_oauth2_7": [
-              "content"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ]
-      }
-    },
-    "/cms/blogs/2026-09/tags/cursor/query": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "Query Tags",
-        "description": "Retrieve a list of blog tags using various filters and sorting options. This endpoint supports pagination and allows you to filter tags based on creation and update timestamps. It is useful for managing and organizing blog content by tags.",
-        "operationId": "CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery",
-        "parameters": [
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "archived",
-            "in": "query",
-            "description": "Whether to return only results that have been archived.",
-            "schema": {
-              "type": "boolean",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAfter",
-            "in": "query",
-            "description": "Filter tags created after a specific date. The value should be in date-time format.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdAt",
-            "in": "query",
-            "description": "Filter tags by their creation date. The value should be in date-time format.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "createdBefore",
-            "in": "query",
-            "description": "Filter tags created before a specific date. The value should be in date-time format.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "example": null
-            }
-          },
-          {
-            "name": "property",
-            "in": "query",
-            "description": "Specify which properties of the tags to include in the response.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "sort",
-            "in": "query",
-            "description": "Specify the sort order of the results. Accepts an array of fields to sort by.",
-            "schema": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "example": null
-              },
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAfter",
-            "in": "query",
-            "description": "Filter tags updated after a specific date. The value should be in date-time format.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedAt",
-            "in": "query",
-            "description": "Filter tags by their last updated date. The value should be in date-time format.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          },
-          {
-            "name": "updatedBefore",
-            "in": "query",
-            "description": "Filter tags updated before a specific date. The value should be in date-time format.",
-            "schema": {
-              "type": "string",
-              "format": "date-time",
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema"
-                },
-                "examples": {
-                  "example": {
-                    "value": null
-                  }
-                }
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/cms_Error_7"
-          }
-        },
-        "security": [
-          {
-            "cms_oauth2_7": [
-              "cms.blogs.blog_posts.read"
-            ]
-          },
-          {
-            "cms_oauth2_7": [
-              "content"
+              "cms.blogs.blog_posts.publish"
             ]
           }
         ],
@@ -17220,6 +16281,626 @@
         ]
       }
     },
+    "/cms/blogs/2026-09/authors/cursor": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "List Authors",
+        "description": "Retrieve a list of blog authors using cursor-based pagination. This endpoint allows filtering by creation and update timestamps, sorting, and limiting the number of results per page. It is useful for managing and displaying blog authors in a paginated format.",
+        "operationId": "CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "archived",
+            "in": "query",
+            "description": "Whether to return only results that have been archived.",
+            "schema": {
+              "type": "boolean",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAfter",
+            "in": "query",
+            "description": "Filter authors created after the specified timestamp. Format must be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "in": "query",
+            "description": "Filter authors by the exact creation timestamp. Format must be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Filter authors created before the specified timestamp. Format must be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "The maximum number of results to display per page.",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": null
+            }
+          },
+          {
+            "name": "property",
+            "in": "query",
+            "description": "Specify a property to include in the response.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Specify the sorting order of the results. Accepts an array of strings.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "example": null
+              },
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAfter",
+            "in": "query",
+            "description": "Filter authors updated after the specified timestamp. Format must be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAt",
+            "in": "query",
+            "description": "Filter authors by the exact update timestamp. Format must be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedBefore",
+            "in": "query",
+            "description": "Filter authors updated before the specified timestamp. Format must be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200Response"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/cms_Error_10"
+          }
+        },
+        "security": [
+          {
+            "cms_oauth2_10": [
+              "cms.blogs.blog_posts.read"
+            ]
+          },
+          {
+            "cms_oauth2_10": [
+              "content"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
+    "/cms/blogs/2026-09/authors/cursor/query": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "Query authors",
+        "description": "Retrieve a list of blog authors using various filters and sorting options. This endpoint supports pagination and allows filtering by creation and update timestamps. It is useful for fetching specific authors based on their creation or update dates, or for retrieving archived authors.",
+        "operationId": "CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "archived",
+            "in": "query",
+            "description": "Whether to return only results that have been archived.",
+            "schema": {
+              "type": "boolean",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAfter",
+            "in": "query",
+            "description": "Filter authors created after a specific date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "in": "query",
+            "description": "Filter authors by their exact creation date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Filter authors created before a specific date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "The maximum number of results to display per page.",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": null
+            }
+          },
+          {
+            "name": "property",
+            "in": "query",
+            "description": "Specify which properties of the authors to include in the response.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Specify the sorting order for the results. Accepts an array of strings.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "example": null
+              },
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAfter",
+            "in": "query",
+            "description": "Filter authors updated after a specific date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAt",
+            "in": "query",
+            "description": "Filter authors by their exact update date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedBefore",
+            "in": "query",
+            "description": "Filter authors updated before a specific date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200Response"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/cms_Error_10"
+          }
+        },
+        "security": [
+          {
+            "cms_oauth2_10": [
+              "cms.blogs.blog_posts.read"
+            ]
+          },
+          {
+            "cms_oauth2_10": [
+              "content"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
+    "/cms/blogs/2026-09/posts/cursor": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "List posts",
+        "description": "Retrieve a list of blog posts using cursor-based pagination. This endpoint allows filtering by creation and update timestamps, sorting, and limiting the number of results per page. It is useful for fetching large sets of blog posts efficiently.",
+        "operationId": "CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "archived",
+            "in": "query",
+            "description": "Whether to return only results that have been archived.",
+            "schema": {
+              "type": "boolean",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAfter",
+            "in": "query",
+            "description": "Filter posts created after the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "in": "query",
+            "description": "Filter posts by the exact creation date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Filter posts created before the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "The maximum number of results to display per page.",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": null
+            }
+          },
+          {
+            "name": "property",
+            "in": "query",
+            "description": "A specific property to include in the response.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "An array of fields to sort the results by.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "example": null
+              },
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAfter",
+            "in": "query",
+            "description": "Filter posts updated after the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAt",
+            "in": "query",
+            "description": "Filter posts by the exact update date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedBefore",
+            "in": "query",
+            "description": "Filter posts updated before the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/cms_Error_10"
+          }
+        },
+        "security": [
+          {
+            "cms_oauth2_10": [
+              "cms.blogs.blog_posts.read"
+            ]
+          },
+          {
+            "cms_oauth2_10": [
+              "content"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
+    "/cms/blogs/2026-09/posts/cursor/query": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "Query Posts",
+        "description": "Retrieve a list of blog posts using various filters and sorting options. This endpoint supports pagination and allows you to filter posts based on creation or update times, sort them, and specify properties to include in the response. It can also include archived posts if specified.",
+        "operationId": "CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "archived",
+            "in": "query",
+            "description": "Whether to return only results that have been archived.",
+            "schema": {
+              "type": "boolean",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAfter",
+            "in": "query",
+            "description": "Filter posts created after the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "in": "query",
+            "description": "Filter posts by their exact creation date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Filter posts created before the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "The maximum number of results to display per page.",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": null
+            }
+          },
+          {
+            "name": "property",
+            "in": "query",
+            "description": "Specify properties to include in the response.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "An array of fields to sort the results by.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "example": null
+              },
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAfter",
+            "in": "query",
+            "description": "Filter posts updated after the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAt",
+            "in": "query",
+            "description": "Filter posts by their exact update date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedBefore",
+            "in": "query",
+            "description": "Filter posts updated before the specified date and time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200Response"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/cms_Error_10"
+          }
+        },
+        "security": [
+          {
+            "cms_oauth2_10": [
+              "cms.blogs.blog_posts.read"
+            ]
+          },
+          {
+            "cms_oauth2_10": [
+              "content"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
     "/cms/blogs/2026-09/tags": {
       "get": {
         "tags": [
@@ -17745,6 +17426,316 @@
           }
         },
         "security": [
+          {
+            "cms_oauth2_10": [
+              "content"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
+    "/cms/blogs/2026-09/tags/cursor": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "List Tags",
+        "description": "Retrieve a list of blog tags from your HubSpot account. This endpoint supports filtering by creation and update timestamps, sorting, and pagination. It is useful for managing and organizing tags associated with blog posts.",
+        "operationId": "CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "archived",
+            "in": "query",
+            "description": "Whether to return only results that have been archived.",
+            "schema": {
+              "type": "boolean",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAfter",
+            "in": "query",
+            "description": "Filter tags created after the specified timestamp. Format should be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "in": "query",
+            "description": "Filter tags by their exact creation timestamp. Format should be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Filter tags created before the specified timestamp. Format should be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "The maximum number of results to display per page.",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": null
+            }
+          },
+          {
+            "name": "property",
+            "in": "query",
+            "description": "Specify additional properties to include in the response.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Specify the order in which to sort the results. Accepts an array of strings.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "example": null
+              },
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAfter",
+            "in": "query",
+            "description": "Filter tags updated after the specified timestamp. Format should be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAt",
+            "in": "query",
+            "description": "Filter tags by their exact update timestamp. Format should be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedBefore",
+            "in": "query",
+            "description": "Filter tags updated before the specified timestamp. Format should be date-time.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200Response"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/cms_Error_10"
+          }
+        },
+        "security": [
+          {
+            "cms_oauth2_10": [
+              "cms.blogs.blog_posts.read"
+            ]
+          },
+          {
+            "cms_oauth2_10": [
+              "content"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.hubapi.com"
+          }
+        ]
+      }
+    },
+    "/cms/blogs/2026-09/tags/cursor/query": {
+      "get": {
+        "tags": [
+          "Basic"
+        ],
+        "summary": "Query Tags",
+        "description": "Retrieve a list of blog tags with various filtering and sorting options. This endpoint supports pagination and can return archived tags if specified. Use this endpoint to manage and organize your blog tags effectively.",
+        "operationId": "CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "archived",
+            "in": "query",
+            "description": "Whether to return only results that have been archived.",
+            "schema": {
+              "type": "boolean",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAfter",
+            "in": "query",
+            "description": "Filter tags created after a specific date. The value should be in date-time format.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "in": "query",
+            "description": "Filter tags by their creation date. The value should be in date-time format.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Filter tags created before a specific date. The value should be in date-time format.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "The maximum number of results to display per page.",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "example": null
+            }
+          },
+          {
+            "name": "property",
+            "in": "query",
+            "description": "Specify which properties of the tags to include in the response.",
+            "schema": {
+              "type": "string",
+              "example": null
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Specify the order of the results. Accepts an array of strings.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "example": null
+              },
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAfter",
+            "in": "query",
+            "description": "Filter tags updated after a specific date. The value should be in date-time format.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedAt",
+            "in": "query",
+            "description": "Filter tags by their last updated date. The value should be in date-time format.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          },
+          {
+            "name": "updatedBefore",
+            "in": "query",
+            "description": "Filter tags updated before a specific date. The value should be in date-time format.",
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "successful operation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200Response"
+                },
+                "example": null
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/cms_Error_10"
+          }
+        },
+        "security": [
+          {
+            "cms_oauth2_10": [
+              "cms.blogs.blog_posts.read"
+            ]
+          },
           {
             "cms_oauth2_10": [
               "content"
@@ -76239,7 +76230,7 @@
         "tags": [
           "Batch"
         ],
-        "summary": "Create or update a batch of contacts",
+        "summary": "Upsert contacts",
         "description": "Upsert a batch of contacts. The \u0060inputs\u0060 array can contain a \u0060properties\u0060 object to define property values for each record.",
         "operationId": "CrmPostCrmObjects202609ContactsBatchUpsertCrmObjects202609BetaObjectTypeBatchUpsert",
         "requestBody": {
@@ -79530,569 +79521,6 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/CrmSimplePublicObject7"
-                },
-                "example": null
-              }
-            }
-          },
-          "default": {
-            "$ref": "#/components/responses/crm_Error_11"
-          }
-        },
-        "security": [
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tickets.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tickets.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deals.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.services.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.subscriptions.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tickets.sensitive.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.orders.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.listings.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.custom.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.companies.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.custom.sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tasks.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.custom.highly_sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.companies.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.appointments.sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contacts.highly_sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.forecasts.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tickets.highly_sensitive.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.companies.sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tickets.sensitive.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "media_bridge.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deals.highly_sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contacts.highly_sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contracts.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.companies.highly_sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.commercepayments.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deal_plan_milestones.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.invoices.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deal_plans.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contacts.sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.calls.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deal_splits.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.users.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.custom.sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.meetings.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deal_splits.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.users.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.orders.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.partner-services.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.partner-services.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.appointments.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.projects.highly_sensitive.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.carts.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deal_plans.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tickets.highly_sensitive.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.tasks.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.commercepayments.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "revenue.contracts.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.feedback_submissions.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.products.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.services.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.emails.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.subscriptions.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deals.sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contacts.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.appointments.sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "cpq.price_books.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.meetings.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.invoices.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.projects.highly_sensitive.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.quote_templates.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.custom.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.notes.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deals.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "e-commerce"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.appointments.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.companies.sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.projects.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.companies.highly_sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.custom.highly_sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deals.highly_sensitive.write.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.calls.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.goals.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.line_items.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.projects.sensitive.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contacts.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.goals.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.line_items.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.partner-clients.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.projects.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deals.sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.projects.sensitive.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.deal_plan_milestones.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.quotes.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.leads.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.leads.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.carts.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.emails.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.courses.write"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.quotes.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.partner-clients.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.courses.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.notes.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.listings.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.contacts.sensitive.read.v2"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "crm.objects.products.read"
-            ]
-          },
-          {
-            "crm_oauth2_11": [
-              "oauth"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.hubapi.com"
-          }
-        ],
-        "x-hubspot-user-level-auth": {
-          "internalOnly": false
-        }
-      }
-    },
-    "/crm/objects/2026-09/contacts/{contactId}/associations/{toObjectType}": {
-      "get": {
-        "tags": [
-          "Basic"
-        ],
-        "summary": "List associations",
-        "description": "List all associations of a specific object by its type. This endpoint allows you to retrieve associations for a given object, identified by its object type and ID, to another specified object type. It supports pagination with a maximum of 500 results per call.",
-        "operationId": "CrmGetCrmObjects202609ContactsContactIdAssociationsToObjectTypeCrmObjects202609BetaObjectTypeObjectIdAssociationsToObjectType",
-        "parameters": [
-          {
-            "name": "contactId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "pattern": ".\u002B",
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "toObjectType",
-            "in": "path",
-            "description": "The type of the associated objects to retrieve.",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "after",
-            "in": "query",
-            "description": "The paging cursor token of the last successfully read resource will be returned as the \u0060paging.next.after\u0060 JSON property of a paged response containing more results.",
-            "schema": {
-              "type": "string",
-              "example": null
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "description": "The maximum number of results to display per page.",
-            "schema": {
-              "type": "integer",
-              "format": "int32",
-              "default": 500,
-              "example": null
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging7"
                 },
                 "example": null
               }
@@ -86756,7 +86184,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging8"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging7"
                 },
                 "example": null
               }
@@ -94473,7 +93901,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging9"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging8"
                 },
                 "example": null
               }
@@ -103205,7 +102633,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging10"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging9"
                 },
                 "example": null
               }
@@ -110897,7 +110325,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging11"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging10"
                 },
                 "example": null
               }
@@ -118289,7 +117717,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging12"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging11"
                 },
                 "example": null
               }
@@ -126144,7 +125572,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging13"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging12"
                 },
                 "example": null
               }
@@ -133861,7 +133289,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging14"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging13"
                 },
                 "example": null
               }
@@ -141777,7 +141205,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging15"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging14"
                 },
                 "example": null
               }
@@ -149834,7 +149262,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging16"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging15"
                 },
                 "example": null
               }
@@ -157291,7 +156719,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging17"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging16"
                 },
                 "example": null
               }
@@ -168894,7 +168322,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging18"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging17"
                 },
                 "example": null
               }
@@ -176586,7 +176014,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging19"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging18"
                 },
                 "example": null
               }
@@ -186558,7 +185986,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging20"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging19"
                 },
                 "example": null
               }
@@ -194275,7 +193703,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging21"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging20"
                 },
                 "example": null
               }
@@ -213007,7 +212435,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging22"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging21"
                 },
                 "example": null
               }
@@ -222653,7 +222081,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging23"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging22"
                 },
                 "example": null
               }
@@ -236639,7 +236067,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging24"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging23"
                 },
                 "example": null
               }
@@ -244356,7 +243784,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging25"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging24"
                 },
                 "example": null
               }
@@ -251552,7 +250980,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging26"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging25"
                 },
                 "example": null
               }
@@ -273943,7 +273371,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging27"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging26"
                 },
                 "example": null
               }
@@ -281635,7 +281063,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging28"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging27"
                 },
                 "example": null
               }
@@ -289701,7 +289129,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging29"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging28"
                 },
                 "example": null
               }
@@ -297393,7 +296821,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging30"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging29"
                 },
                 "example": null
               }
@@ -305299,7 +304727,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging31"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging30"
                 },
                 "example": null
               }
@@ -324922,7 +324350,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging32"
+                  "$ref": "#/components/schemas/CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging31"
                 },
                 "example": null
               }
@@ -426719,6 +426147,7 @@
           "en-au",
           "en-bb",
           "en-be",
+          "en-bg",
           "en-bi",
           "en-bm",
           "en-bs",
@@ -426976,7 +426405,6 @@
           "haw",
           "haw-us",
           "he",
-          "he-il",
           "he-il",
           "hi",
           "hi-in",
@@ -427416,7 +426844,6 @@
           "xog-ug",
           "yav",
           "yav-cm",
-          "yi",
           "yi",
           "yi-001",
           "yi-ua",
@@ -428117,6 +427544,10 @@
             {
               "value": "en-be",
               "name": "EnBe"
+            },
+            {
+              "value": "en-bg",
+              "name": "EnBg"
             },
             {
               "value": "en-bi",
@@ -429148,7 +428579,7 @@
             },
             {
               "value": "he-il",
-              "name": "HeIl1"
+              "name": "HeIl"
             },
             {
               "value": "hi",
@@ -430904,7 +430335,7 @@
             },
             {
               "value": "yi",
-              "name": "Yi1"
+              "name": "Yi"
             },
             {
               "value": "yi-001",
@@ -431189,6 +430620,7 @@
           "en-au",
           "en-bb",
           "en-be",
+          "en-bg",
           "en-bi",
           "en-bm",
           "en-bs",
@@ -432585,6 +432017,10 @@
             {
               "value": "en-be",
               "name": "EnBe"
+            },
+            {
+              "value": "en-bg",
+              "name": "EnBg"
             },
             {
               "value": "en-bi",
@@ -436077,6 +435513,7 @@
           "en-au",
           "en-bb",
           "en-be",
+          "en-bg",
           "en-bi",
           "en-bm",
           "en-bs",
@@ -437473,6 +436910,10 @@
             {
               "value": "en-be",
               "name": "EnBe"
+            },
+            {
+              "value": "en-bg",
+              "name": "EnBg"
             },
             {
               "value": "en-bi",
@@ -440781,6 +440222,7 @@
           "en-au",
           "en-bb",
           "en-be",
+          "en-bg",
           "en-bi",
           "en-bm",
           "en-bs",
@@ -442176,6 +441618,10 @@
             {
               "value": "en-be",
               "name": "EnBe"
+            },
+            {
+              "value": "en-bg",
+              "name": "EnBg"
             },
             {
               "value": "en-bi",
@@ -500894,41 +500340,6 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel7": {
-        "required": [
-          "category",
-          "typeId"
-        ],
-        "type": "object",
-        "properties": {
-          "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory7"
-          },
-          "fromObjectTypeId": {
-            "type": "string",
-            "description": "A string representing the type ID of the object from which the association originates.",
-            "example": null
-          },
-          "label": {
-            "type": "string",
-            "description": "A string representing the label for the association.",
-            "example": null
-          },
-          "toObjectTypeId": {
-            "type": "string",
-            "description": "A string representing the type ID of the object to which the association is directed.",
-            "example": null
-          },
-          "typeId": {
-            "type": "integer",
-            "description": "An integer representing the unique identifier for the association type.",
-            "format": "int32",
-            "example": null
-          }
-        },
-        "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
-        "example": null
-      },
       "CrmBatchInputSimplePublicObjectBatchInput7": {
         "required": [
           "inputs"
@@ -501273,27 +500684,6 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging7": {
-        "required": [
-          "results"
-        ],
-        "type": "object",
-        "properties": {
-          "paging": {
-            "$ref": "#/components/schemas/CrmForwardPaging9"
-          },
-          "results": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel7"
-            },
-            "description": "An array of multi-associated objects with labels, each containing information about the associated object and the types of associations.",
-            "example": null
-          }
-        },
-        "description": "Represents a paginated collection of objects that are associated with multiple labels, including the results and pagination details. This component is used when retrieving associated objects with specific labels in a forward-paging manner.",
-        "example": null
-      },
       "CrmCollectionResponseSimplePublicObjectWithAssociationsForwardPaging7": {
         "required": [
           "results"
@@ -501494,30 +500884,6 @@
           }
         },
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
-        "example": null
-      },
-      "CrmMultiAssociatedObjectWithLabel7": {
-        "required": [
-          "associationTypes",
-          "toObjectId"
-        ],
-        "type": "object",
-        "properties": {
-          "associationTypes": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel7"
-            },
-            "description": "An array of association types, each including a label. Each item in the array is an object that specifies the type of association and its label.",
-            "example": null
-          },
-          "toObjectId": {
-            "type": "string",
-            "description": "The unique identifier of the target object to which associations are made. It is a string.",
-            "example": null
-          }
-        },
-        "description": "Represents an object that is associated with multiple other objects, with optional context.",
         "example": null
       },
       "CrmNextPage9": {
@@ -502203,39 +501569,6 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory7": {
-        "enum": [
-          "HUBSPOT_DEFINED",
-          "INTEGRATOR_DEFINED",
-          "USER_DEFINED",
-          "WORK"
-        ],
-        "type": "string",
-        "description": "The category of the association. Valid values include \u0027HUBSPOT_DEFINED\u0027, \u0027USER_DEFINED\u0027, \u0027INTEGRATOR_DEFINED\u0027, and \u0027WORK\u0027.",
-        "example": null,
-        "x-ms-enum": {
-          "name": "AssociationSpecWithLabelCategory",
-          "modelAsString": false,
-          "values": [
-            {
-              "value": "HUBSPOT_DEFINED",
-              "name": "HubspotDefined"
-            },
-            {
-              "value": "INTEGRATOR_DEFINED",
-              "name": "IntegratorDefined"
-            },
-            {
-              "value": "USER_DEFINED",
-              "name": "UserDefined"
-            },
-            {
-              "value": "WORK",
-              "name": "Work"
-            }
-          ]
-        }
-      },
       "CrmBatchResponseSimplePublicObjectStatus7": {
         "enum": [
           "CANCELED",
@@ -502507,7 +501840,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel8": {
+      "CrmAssociationSpecWithLabel7": {
         "required": [
           "category",
           "typeId"
@@ -502515,7 +501848,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory8"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory7"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -502886,7 +502219,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging8": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging7": {
         "required": [
           "results"
         ],
@@ -502898,7 +502231,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel8"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel7"
             },
             "description": "An array of multi-associated objects, each containing details about the associations and their labels.",
             "example": null
@@ -503109,7 +502442,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel8": {
+      "CrmMultiAssociatedObjectWithLabel7": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -503119,7 +502452,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel8"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel7"
             },
             "description": "An array of association specifications with labels, detailing the types of associations between the objects. Each item in the array is an object that includes information about the association category, type ID, and optional label.",
             "example": null
@@ -503775,7 +503108,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory8": {
+      "CrmAssociationSpecWithLabelCategory7": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -504079,7 +503412,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel9": {
+      "CrmAssociationSpecWithLabel8": {
         "required": [
           "category",
           "typeId"
@@ -504087,7 +503420,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory9"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory8"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -504458,7 +503791,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging9": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging8": {
         "required": [
           "results"
         ],
@@ -504470,7 +503803,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel9"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel8"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details about the associated object and its labels.",
             "example": null
@@ -504681,7 +504014,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel9": {
+      "CrmMultiAssociatedObjectWithLabel8": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -504691,7 +504024,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel9"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel8"
             },
             "description": "An array of association specifications, each including a label and type information. This defines the types of associations between the objects.",
             "example": null
@@ -505388,7 +504721,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory9": {
+      "CrmAssociationSpecWithLabelCategory8": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -506772,7 +506105,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel10": {
+      "CrmAssociationSpecWithLabel9": {
         "required": [
           "category",
           "typeId"
@@ -506780,7 +506113,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory10"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory9"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -507151,7 +506484,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging10": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging9": {
         "required": [
           "results"
         ],
@@ -507163,7 +506496,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel10"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel9"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details of the associated object and the labels applied to it.",
             "example": null
@@ -507374,7 +506707,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel10": {
+      "CrmMultiAssociatedObjectWithLabel9": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -507384,7 +506717,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel10"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel9"
             },
             "description": "An array of association specifications, each including a label. Each item in the array is an object that defines the type and category of the association.",
             "example": null
@@ -508081,7 +507414,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory10": {
+      "CrmAssociationSpecWithLabelCategory9": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -508385,7 +507718,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel11": {
+      "CrmAssociationSpecWithLabel10": {
         "required": [
           "category",
           "typeId"
@@ -508393,7 +507726,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory11"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory10"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -508764,7 +508097,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging11": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging10": {
         "required": [
           "results"
         ],
@@ -508776,7 +508109,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel11"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel10"
             },
             "description": "An array of objects, each representing an association with a label. Each object contains details about the associated object and the types of associations.",
             "example": null
@@ -508987,7 +508320,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel11": {
+      "CrmMultiAssociatedObjectWithLabel10": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -508997,7 +508330,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel11"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel10"
             },
             "description": "An array of association specifications, each including a label. These define the types of associations between the objects.",
             "example": null
@@ -509694,7 +509027,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory11": {
+      "CrmAssociationSpecWithLabelCategory10": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -509998,7 +509331,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel12": {
+      "CrmAssociationSpecWithLabel11": {
         "required": [
           "category",
           "typeId"
@@ -510006,7 +509339,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory12"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory11"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -510377,7 +509710,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging12": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging11": {
         "required": [
           "results"
         ],
@@ -510389,7 +509722,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel12"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel11"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details about the associated object and the types of associations.",
             "example": null
@@ -510600,7 +509933,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel12": {
+      "CrmMultiAssociatedObjectWithLabel11": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -510610,7 +509943,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel12"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel11"
             },
             "description": "An array of association specifications, each including a label. This defines the types of associations and their labels between the objects.",
             "example": null
@@ -511307,7 +510640,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory12": {
+      "CrmAssociationSpecWithLabelCategory11": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -512981,7 +512314,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel13": {
+      "CrmAssociationSpecWithLabel12": {
         "required": [
           "category",
           "typeId"
@@ -512989,7 +512322,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory13"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory12"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -513360,7 +512693,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging13": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging12": {
         "required": [
           "results"
         ],
@@ -513372,7 +512705,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel13"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel12"
             },
             "description": "An array of objects, each representing a multi-associated object with labels. Each item includes the associated object ID and the types of associations with labels.",
             "example": null
@@ -513583,7 +512916,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel13": {
+      "CrmMultiAssociatedObjectWithLabel12": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -513593,7 +512926,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel13"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel12"
             },
             "description": "An array of association specifications, each including a type and label. These define the nature of the association between the objects.",
             "example": null
@@ -514290,7 +513623,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory13": {
+      "CrmAssociationSpecWithLabelCategory12": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -514594,7 +513927,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel14": {
+      "CrmAssociationSpecWithLabel13": {
         "required": [
           "category",
           "typeId"
@@ -514602,7 +513935,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory14"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory13"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -514973,7 +514306,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging14": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging13": {
         "required": [
           "results"
         ],
@@ -514985,7 +514318,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel14"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel13"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details about the associated object and the types of associations.",
             "example": null
@@ -515196,7 +514529,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel14": {
+      "CrmMultiAssociatedObjectWithLabel13": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -515206,7 +514539,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel14"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel13"
             },
             "description": "An array of association specifications with labels, detailing the types of associations and their corresponding labels. Each item in the array is an object of type AssociationSpecWithLabel.",
             "example": null
@@ -515903,7 +515236,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory14": {
+      "CrmAssociationSpecWithLabelCategory13": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -516722,7 +516055,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel15": {
+      "CrmAssociationSpecWithLabel14": {
         "required": [
           "category",
           "typeId"
@@ -516730,7 +516063,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory15"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory14"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -517101,7 +516434,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging15": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging14": {
         "required": [
           "results"
         ],
@@ -517113,7 +516446,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel15"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel14"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details about the associated object and its labels.",
             "example": null
@@ -517324,7 +516657,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel15": {
+      "CrmMultiAssociatedObjectWithLabel14": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -517334,7 +516667,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel15"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel14"
             },
             "description": "An array of association specifications, each including a label. These define the types of associations between the objects.",
             "example": null
@@ -518031,7 +517364,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory15": {
+      "CrmAssociationSpecWithLabelCategory14": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -520952,7 +520285,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel16": {
+      "CrmAssociationSpecWithLabel15": {
         "required": [
           "category",
           "typeId"
@@ -520960,7 +520293,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory16"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory15"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -521331,7 +520664,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging16": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging15": {
         "required": [
           "results"
         ],
@@ -521343,7 +520676,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel16"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel15"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object contains details about the association types and the associated object ID.",
             "example": null
@@ -521554,7 +520887,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel16": {
+      "CrmMultiAssociatedObjectWithLabel15": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -521564,7 +520897,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel16"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel15"
             },
             "description": "An array of association specifications, each including a label. These define the types of associations between the objects.",
             "example": null
@@ -522261,7 +521594,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory16": {
+      "CrmAssociationSpecWithLabelCategory15": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -522565,7 +521898,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel17": {
+      "CrmAssociationSpecWithLabel16": {
         "required": [
           "category",
           "typeId"
@@ -522573,7 +521906,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory17"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory16"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -522944,7 +522277,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging17": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging16": {
         "required": [
           "results"
         ],
@@ -522956,7 +522289,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel17"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel16"
             },
             "description": "An array of objects, each representing a multi-associated object with labels. Each object contains information about the associations and their respective labels.",
             "example": null
@@ -523167,7 +522500,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel17": {
+      "CrmMultiAssociatedObjectWithLabel16": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -523177,7 +522510,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel17"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel16"
             },
             "description": "An array of association specifications with labels, detailing the types of associations between the objects.",
             "example": null
@@ -523874,7 +523207,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory17": {
+      "CrmAssociationSpecWithLabelCategory16": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -524771,7 +524104,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel18": {
+      "CrmAssociationSpecWithLabel17": {
         "required": [
           "category",
           "typeId"
@@ -524779,7 +524112,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory18"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory17"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -525150,7 +524483,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging18": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging17": {
         "required": [
           "results"
         ],
@@ -525162,7 +524495,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel18"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel17"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details about the associated object and the types of associations.",
             "example": null
@@ -525373,7 +524706,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel18": {
+      "CrmMultiAssociatedObjectWithLabel17": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -525383,7 +524716,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel18"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel17"
             },
             "description": "An array of association specifications, each with a label, defining the types of associations between objects.",
             "example": null
@@ -526080,7 +525413,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory18": {
+      "CrmAssociationSpecWithLabelCategory17": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -526384,7 +525717,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel19": {
+      "CrmAssociationSpecWithLabel18": {
         "required": [
           "category",
           "typeId"
@@ -526392,7 +525725,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory19"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory18"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -526763,7 +526096,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging19": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging18": {
         "required": [
           "results"
         ],
@@ -526775,7 +526108,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel19"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel18"
             },
             "description": "An array of objects, each representing an associated object with labels. Each object contains details about the association types and the ID of the associated object.",
             "example": null
@@ -526986,7 +526319,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel19": {
+      "CrmMultiAssociatedObjectWithLabel18": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -526996,7 +526329,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel19"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel18"
             },
             "description": "An array of association specifications with labels, detailing the types and labels of associations for the object.",
             "example": null
@@ -527693,7 +527026,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory19": {
+      "CrmAssociationSpecWithLabelCategory18": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -534774,7 +534107,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel20": {
+      "CrmAssociationSpecWithLabel19": {
         "required": [
           "category",
           "typeId"
@@ -534782,7 +534115,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory20"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory19"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -535153,7 +534486,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging20": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging19": {
         "required": [
           "results"
         ],
@@ -535165,7 +534498,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel20"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel19"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object contains details about the associated object and the types of associations.",
             "example": null
@@ -535376,7 +534709,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel20": {
+      "CrmMultiAssociatedObjectWithLabel19": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -535386,7 +534719,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel20"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel19"
             },
             "description": "An array of association specifications with labels, detailing the types of associations between the objects.",
             "example": null
@@ -536083,7 +535416,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory20": {
+      "CrmAssociationSpecWithLabelCategory19": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -536387,7 +535720,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel21": {
+      "CrmAssociationSpecWithLabel20": {
         "required": [
           "category",
           "typeId"
@@ -536395,7 +535728,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory21"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory20"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -536766,7 +536099,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging21": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging20": {
         "required": [
           "results"
         ],
@@ -536778,7 +536111,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel21"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel20"
             },
             "description": "An array of objects, each representing an association with a label. Each object contains details about the association, including the associated object ID and the types of associations.",
             "example": null
@@ -536989,7 +536322,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel21": {
+      "CrmMultiAssociatedObjectWithLabel20": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -536999,7 +536332,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel21"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel20"
             },
             "description": "An array of association specifications with labels, detailing the types of associations and their labels. Each item in the array follows the \u0027AssociationSpecWithLabel\u0027 schema.",
             "example": null
@@ -537696,7 +537029,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory21": {
+      "CrmAssociationSpecWithLabelCategory20": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -545620,7 +544953,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel22": {
+      "CrmAssociationSpecWithLabel21": {
         "required": [
           "category",
           "typeId"
@@ -545628,7 +544961,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory22"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory21"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -545999,7 +545332,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging22": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging21": {
         "required": [
           "results"
         ],
@@ -546011,7 +545344,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel22"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel21"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object contains details about the associated object and the labels applied to the association.",
             "example": null
@@ -546222,7 +545555,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel22": {
+      "CrmMultiAssociatedObjectWithLabel21": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -546232,7 +545565,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel22"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel21"
             },
             "description": "An array of association specifications, each containing details about the type and label of the association. Each item in the array is an object of type AssociationSpecWithLabel.",
             "example": null
@@ -546929,7 +546262,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory22": {
+      "CrmAssociationSpecWithLabelCategory21": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -548158,7 +547491,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel23": {
+      "CrmAssociationSpecWithLabel22": {
         "required": [
           "category",
           "typeId"
@@ -548166,7 +547499,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory23"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory22"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -548537,7 +547870,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging23": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging22": {
         "required": [
           "results"
         ],
@@ -548549,7 +547882,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel23"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel22"
             },
             "description": "An array of objects, each representing an associated object with its association types and labels.",
             "example": null
@@ -548760,7 +548093,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel23": {
+      "CrmMultiAssociatedObjectWithLabel22": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -548770,7 +548103,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel23"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel22"
             },
             "description": "An array of association specifications, each including a label. These specify the types of associations that exist between the objects.",
             "example": null
@@ -549467,7 +548800,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory23": {
+      "CrmAssociationSpecWithLabelCategory22": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -556186,7 +555519,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel24": {
+      "CrmAssociationSpecWithLabel23": {
         "required": [
           "category",
           "typeId"
@@ -556194,7 +555527,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory24"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory23"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -556565,7 +555898,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging24": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging23": {
         "required": [
           "results"
         ],
@@ -556577,7 +555910,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel24"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel23"
             },
             "description": "An array of objects, each representing an associated object with its labels. Each item in the array is a MultiAssociatedObjectWithLabel.",
             "example": null
@@ -556788,7 +556121,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel24": {
+      "CrmMultiAssociatedObjectWithLabel23": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -556798,7 +556131,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel24"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel23"
             },
             "description": "An array of association specifications, each including a label, that defines the types of associations between this object and the target object. Each item in the array is an AssociationSpecWithLabel object.",
             "example": null
@@ -557495,7 +556828,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory24": {
+      "CrmAssociationSpecWithLabelCategory23": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -557973,7 +557306,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel25": {
+      "CrmAssociationSpecWithLabel24": {
         "required": [
           "category",
           "typeId"
@@ -557981,7 +557314,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory25"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory24"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -558352,7 +557685,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging25": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging24": {
         "required": [
           "results"
         ],
@@ -558364,7 +557697,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel25"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel24"
             },
             "description": "An array of objects, each representing a CRM object with multiple associations and their corresponding labels.",
             "example": null
@@ -558575,7 +557908,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel25": {
+      "CrmMultiAssociatedObjectWithLabel24": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -558585,7 +557918,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel25"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel24"
             },
             "description": "An array of association specifications, each with a label, defining the types of associations with the target object.",
             "example": null
@@ -559282,7 +558615,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory25": {
+      "CrmAssociationSpecWithLabelCategory24": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -559586,7 +558919,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel26": {
+      "CrmAssociationSpecWithLabel25": {
         "required": [
           "category",
           "typeId"
@@ -559594,7 +558927,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory26"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory25"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -559965,7 +559298,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging26": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging25": {
         "required": [
           "results"
         ],
@@ -559977,7 +559310,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel26"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel25"
             },
             "description": "An array of objects, each containing multiple associations and their respective labels. Each object includes the associated object ID and the types of associations with labels.",
             "example": null
@@ -560188,7 +559521,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel26": {
+      "CrmMultiAssociatedObjectWithLabel25": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -560198,7 +559531,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel26"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel25"
             },
             "description": "An array of association specifications, each including a label. These define the types of associations between the objects.",
             "example": null
@@ -560875,7 +560208,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory26": {
+      "CrmAssociationSpecWithLabelCategory25": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -568054,7 +567387,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel27": {
+      "CrmAssociationSpecWithLabel26": {
         "required": [
           "category",
           "typeId"
@@ -568062,7 +567395,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory27"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory26"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -568433,7 +567766,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging27": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging26": {
         "required": [
           "results"
         ],
@@ -568445,7 +567778,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel27"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel26"
             },
             "description": "An array of objects, each containing multiple associations with labels. These objects are of type MultiAssociatedObjectWithLabel.",
             "example": null
@@ -568656,7 +567989,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel27": {
+      "CrmMultiAssociatedObjectWithLabel26": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -568666,7 +567999,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel27"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel26"
             },
             "description": "An array of association specifications, each including a category, type ID, and optional label. These define the types of associations between the objects.",
             "example": null
@@ -569363,7 +568696,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory27": {
+      "CrmAssociationSpecWithLabelCategory26": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -569667,7 +569000,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel28": {
+      "CrmAssociationSpecWithLabel27": {
         "required": [
           "category",
           "typeId"
@@ -569675,7 +569008,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory28"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory27"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -570046,7 +569379,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging28": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging27": {
         "required": [
           "results"
         ],
@@ -570058,7 +569391,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel28"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel27"
             },
             "description": "An array of objects, each containing multiple associations with labels. Each object includes details about the associated object and the types of associations.",
             "example": null
@@ -570269,7 +569602,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel28": {
+      "CrmMultiAssociatedObjectWithLabel27": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -570279,7 +569612,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel28"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel27"
             },
             "description": "An array of association specifications, each containing details about the type of association and its label. Each item in the array is an object of type AssociationSpecWithLabel.",
             "example": null
@@ -570976,7 +570309,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory28": {
+      "CrmAssociationSpecWithLabelCategory27": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -571458,7 +570791,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel29": {
+      "CrmAssociationSpecWithLabel28": {
         "required": [
           "category",
           "typeId"
@@ -571466,7 +570799,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory29"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory28"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -571837,7 +571170,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging29": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging28": {
         "required": [
           "results"
         ],
@@ -571849,7 +571182,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel29"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel28"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object includes details about the associated object and its labels.",
             "example": null
@@ -572060,7 +571393,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel29": {
+      "CrmMultiAssociatedObjectWithLabel28": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -572070,7 +571403,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel29"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel28"
             },
             "description": "An array of association specifications with labels, detailing the types of associations and their respective labels.",
             "example": null
@@ -572767,7 +572100,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory29": {
+      "CrmAssociationSpecWithLabelCategory28": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -573071,7 +572404,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel30": {
+      "CrmAssociationSpecWithLabel29": {
         "required": [
           "category",
           "typeId"
@@ -573079,7 +572412,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory30"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory29"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -573450,7 +572783,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging30": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging29": {
         "required": [
           "results"
         ],
@@ -573462,7 +572795,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel30"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel29"
             },
             "description": "An array of objects, each representing an association with multiple labels. Each object contains details about the associated object and the labels applied to the association.",
             "example": null
@@ -573673,7 +573006,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel30": {
+      "CrmMultiAssociatedObjectWithLabel29": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -573683,7 +573016,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel30"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel29"
             },
             "description": "An array of association specifications, each including a label. These define the types of associations and their labels between the objects.",
             "example": null
@@ -574380,7 +573713,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory30": {
+      "CrmAssociationSpecWithLabelCategory29": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -575390,7 +574723,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel31": {
+      "CrmAssociationSpecWithLabel30": {
         "required": [
           "category",
           "typeId"
@@ -575398,7 +574731,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory31"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory30"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -575769,7 +575102,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging31": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging30": {
         "required": [
           "results"
         ],
@@ -575781,7 +575114,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel31"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel30"
             },
             "description": "An array of objects, each representing an association with a label. Each object includes details about the associated object and the types of associations.",
             "example": null
@@ -575992,7 +575325,7 @@
         "description": "Paging information for forward-only pagination. Contains the next page reference when more results are available; omitted or empty on the last page.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel31": {
+      "CrmMultiAssociatedObjectWithLabel30": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -576002,7 +575335,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel31"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel30"
             },
             "description": "An array of association specifications, each including a category, type ID, and label. These specify the types of associations between objects.",
             "example": null
@@ -576699,7 +576032,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory31": {
+      "CrmAssociationSpecWithLabelCategory30": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -623946,7 +623279,7 @@
         "description": "Defines the type, direction, and details of the relationship between two CRM objects.",
         "example": null
       },
-      "CrmAssociationSpecWithLabel32": {
+      "CrmAssociationSpecWithLabel31": {
         "required": [
           "category",
           "typeId"
@@ -623954,7 +623287,7 @@
         "type": "object",
         "properties": {
           "category": {
-            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory32"
+            "$ref": "#/components/schemas/CrmAssociationSpecWithLabelCategory31"
           },
           "fromObjectTypeId": {
             "type": "string",
@@ -624378,7 +623711,7 @@
         "description": "Represents a collection of associated IDs returned by an API request, including pagination details for navigating through the results.",
         "example": null
       },
-      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging32": {
+      "CrmCollectionResponseMultiAssociatedObjectWithLabelForwardPaging31": {
         "required": [
           "results"
         ],
@@ -624390,7 +623723,7 @@
           "results": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel32"
+              "$ref": "#/components/schemas/CrmMultiAssociatedObjectWithLabel31"
             },
             "description": "The list of objects that are associated with multiple labels, returned as part of the collection.",
             "example": null
@@ -624644,7 +623977,7 @@
         "description": "The relationship descriptors applicable between two object types.",
         "example": null
       },
-      "CrmMultiAssociatedObjectWithLabel32": {
+      "CrmMultiAssociatedObjectWithLabel31": {
         "required": [
           "associationTypes",
           "toObjectId"
@@ -624654,7 +623987,7 @@
           "associationTypes": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel32"
+              "$ref": "#/components/schemas/CrmAssociationSpecWithLabel31"
             },
             "description": "An array of association types that define the relationships between this object and other objects. This property is required.",
             "example": null
@@ -625369,7 +624702,7 @@
           ]
         }
       },
-      "CrmAssociationSpecWithLabelCategory32": {
+      "CrmAssociationSpecWithLabelCategory31": {
         "enum": [
           "HUBSPOT_DEFINED",
           "INTEGRATOR_DEFINED",
@@ -630290,27 +629623,27 @@
         "type": "string",
         "example": null
       },
-      "CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200ResponseSchema": {
+      "CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200Response": {
         "type": "object",
         "example": null
       },
-      "CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200ResponseSchema": {
+      "CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200Response": {
         "type": "object",
         "example": null
       },
-      "CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200ResponseSchema": {
+      "CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response": {
         "type": "object",
         "example": null
       },
-      "CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200ResponseSchema": {
+      "CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200Response": {
         "type": "object",
         "example": null
       },
-      "CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200ResponseSchema": {
+      "CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200Response": {
         "type": "object",
         "example": null
       },
-      "CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema": {
+      "CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200Response": {
         "type": "object",
         "example": null
       },
@@ -643482,11 +642815,7 @@
             "schema": {
               "$ref": "#/components/schemas/CmsError7"
             },
-            "examples": {
-              "example": {
-                "value": null
-              }
-            }
+            "example": null
           }
         }
       },
@@ -645314,20 +644643,72 @@
             "authorizationUrl": "https://app.hubspot.com/oauth/authorize",
             "tokenUrl": "https://api.hubapi.com/oauth/v1/token",
             "scopes": {
+              "cms.blogs.authors.read": "",
+              "cms.blogs.authors.write": "",
+              "cms.blogs.blog_posts.publish": "",
               "cms.blogs.blog_posts.read": "",
-              "content": ""
+              "cms.blogs.blog_posts.write": "",
+              "cms.blogs.settings.write": "",
+              "cms.blogs.tags.read": "",
+              "cms.blogs.tags.write": ""
             }
           }
         },
         "x-hubspot-app-availability": {
+          "cms.blogs.authors.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "cms.blogs.authors.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "cms.blogs.blog_posts.publish": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
           "cms.blogs.blog_posts.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
             "user": [
               "public",
               "private"
             ],
             "developer": false
           },
-          "content": {
+          "cms.blogs.blog_posts.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "cms.blogs.settings.write": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "cms.blogs.tags.read": {
+            "portal": [
+              "public",
+              "private"
+            ],
+            "developer": false
+          },
+          "cms.blogs.tags.write": {
             "portal": [
               "public",
               "private"
@@ -760979,18 +760360,6 @@
           "dataHub": "FREE"
         },
         "x-client-unused-schemas": {
-          "CursorPagedResultBlogAuthorLong": {
-            "type": "object",
-            "example": null
-          },
-          "CursorPagedResultBlogPostLong": {
-            "type": "object",
-            "example": null
-          },
-          "CursorPagedResultTagLong": {
-            "type": "object",
-            "example": null
-          },
           "PublicAccessRule": {
             "type": "object",
             "example": null
@@ -761362,6 +760731,7 @@
               "en-au",
               "en-bb",
               "en-be",
+              "en-bg",
               "en-bi",
               "en-bm",
               "en-bs",
@@ -762757,6 +762127,10 @@
                 {
                   "value": "en-be",
                   "name": "EnBe"
+                },
+                {
+                  "value": "en-bg",
+                  "name": "EnBg"
                 },
                 {
                   "value": "en-bi",
@@ -776799,138 +776173,6 @@
           "dataHub": "FREE"
         },
         "x-client-unused-schemas": {
-          "BatchResponsePublicDefaultAssociation": {
-            "required": [
-              "completedAt",
-              "results",
-              "startedAt",
-              "status"
-            ],
-            "type": "object",
-            "properties": {
-              "completedAt": {
-                "type": "string",
-                "description": "The date and time when the batch operation was completed, in ISO 8601 format.",
-                "format": "date-time",
-                "example": null
-              },
-              "errors": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/StandardError"
-                },
-                "description": "An array of StandardError objects detailing any errors that occurred during the batch operation.",
-                "example": null
-              },
-              "links": {
-                "$ref": "#/components/schemas/BatchResponsePublicDefaultAssociationLinksProperty"
-              },
-              "numErrors": {
-                "type": "integer",
-                "description": "The number of errors encountered during the batch operation.",
-                "format": "int32",
-                "example": null
-              },
-              "requestedAt": {
-                "type": "string",
-                "description": "The date and time when the batch operation was requested, in ISO 8601 format.",
-                "format": "date-time",
-                "example": null
-              },
-              "results": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/components/schemas/PublicDefaultAssociation"
-                },
-                "description": "An array of PublicDefaultAssociation objects representing the results of the batch operation.",
-                "example": null
-              },
-              "startedAt": {
-                "type": "string",
-                "description": "The date and time when the batch operation started, in ISO 8601 format.",
-                "format": "date-time",
-                "example": null
-              },
-              "status": {
-                "$ref": "#/components/schemas/BatchResponsePublicDefaultAssociationStatus"
-              }
-            },
-            "description": "The response returned after performing a batch operation on associations.",
-            "example": null
-          },
-          "LabelsBetweenObjectPair": {
-            "required": [
-              "fromObjectId",
-              "fromObjectTypeId",
-              "labels",
-              "toObjectId",
-              "toObjectTypeId"
-            ],
-            "type": "object",
-            "properties": {
-              "fromObjectId": {
-                "type": "string",
-                "description": "The unique identifier of the source object in the association. It is a string.",
-                "example": null
-              },
-              "fromObjectTypeId": {
-                "type": "string",
-                "description": "The type identifier of the source object in the association. It is a string.",
-                "example": null
-              },
-              "labels": {
-                "type": "array",
-                "items": {
-                  "type": "string",
-                  "example": null
-                },
-                "description": "An array of strings representing the labels that describe the association between the two objects.",
-                "example": null
-              },
-              "toObjectId": {
-                "type": "string",
-                "description": "The unique identifier of the target object in the association. It is a string.",
-                "example": null
-              },
-              "toObjectTypeId": {
-                "type": "string",
-                "description": "The type identifier of the target object in the association. It is a string.",
-                "example": null
-              }
-            },
-            "description": "The relationship descriptors applicable between two object types.",
-            "example": null
-          },
-          "PublicDefaultAssociation": {
-            "required": [
-              "associationSpec",
-              "from",
-              "to"
-            ],
-            "type": "object",
-            "properties": {
-              "associationSpec": {
-                "$ref": "#/components/schemas/AssociationSpec"
-              },
-              "from": {
-                "$ref": "#/components/schemas/PublicObjectId"
-              },
-              "to": {
-                "$ref": "#/components/schemas/PublicObjectId"
-              }
-            },
-            "description": "The PublicDefaultAssociation component represents the default association configuration between two objects in HubSpot. It is used to define how objects are related to each other within the platform.",
-            "example": null
-          },
-          "BatchResponsePublicDefaultAssociationLinks": {
-            "type": "object",
-            "additionalProperties": {
-              "type": "string",
-              "example": null
-            },
-            "description": "A map of link names to associated URIs, providing additional information about the batch operation.",
-            "example": null
-          },
           "BatchResponseSimplePublicObjectLinks": {
             "type": "object",
             "additionalProperties": {
@@ -777157,48 +776399,6 @@
           "ExamplePayload": {
             "type": "object",
             "description": "Placeholder schema for path example refs"
-          },
-          "BatchResponsePublicDefaultAssociationLinksProperty": {
-            "type": "object",
-            "additionalProperties": {
-              "type": "string",
-              "example": null
-            },
-            "description": "A map of link names to associated URIs, providing additional information about the batch operation.",
-            "example": null
-          },
-          "BatchResponsePublicDefaultAssociationStatus": {
-            "enum": [
-              "CANCELED",
-              "COMPLETE",
-              "PENDING",
-              "PROCESSING"
-            ],
-            "type": "string",
-            "description": "The current status of the batch operation. Valid values include \u0027PENDING\u0027, \u0027PROCESSING\u0027, \u0027CANCELED\u0027, and \u0027COMPLETE\u0027.",
-            "example": null,
-            "x-ms-enum": {
-              "name": "BatchResponsePublicDefaultAssociationStatus",
-              "modelAsString": false,
-              "values": [
-                {
-                  "value": "CANCELED",
-                  "name": "Canceled"
-                },
-                {
-                  "value": "COMPLETE",
-                  "name": "Complete"
-                },
-                {
-                  "value": "PENDING",
-                  "name": "Pending"
-                },
-                {
-                  "value": "PROCESSING",
-                  "name": "Processing"
-                }
-              ]
-            }
           },
           "PostCrmObjects202609ContactsBatchReadCrmObjects202609BetaObjectTypeBatchReadSuccessResponse": {
             "anyOf": [
@@ -797848,30 +797048,6 @@
       "type": "object",
       "example": null
     },
-    "GetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200Response": {
-      "type": "object",
-      "example": null
-    },
-    "GetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200Response": {
-      "type": "object",
-      "example": null
-    },
-    "GetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response": {
-      "type": "object",
-      "example": null
-    },
-    "GetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200Response": {
-      "type": "object",
-      "example": null
-    },
-    "GetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200Response": {
-      "type": "object",
-      "example": null
-    },
-    "GetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200Response": {
-      "type": "object",
-      "example": null
-    },
     "CmsBatchInputJsonNodeInputsItemProperty2": {
       "type": "object",
       "example": null
@@ -798160,27 +797336,27 @@
       "description": "A map of link names to associated URIs containing documentation about the error or recommended remediation steps",
       "example": null
     },
-    "CmsGetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200Response": {
+    "GetCmsBlogs202609AuthorsCursorCmsBlogsV3AuthorsCursor200Response": {
       "type": "object",
       "example": null
     },
-    "CmsGetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200Response": {
+    "GetCmsBlogs202609AuthorsCursorQueryCmsBlogsV3AuthorsCursorQuery200Response": {
       "type": "object",
       "example": null
     },
-    "CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response": {
+    "GetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response": {
       "type": "object",
       "example": null
     },
-    "CmsGetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200Response": {
+    "GetCmsBlogs202609PostsCursorQueryCmsBlogsV3PostsCursorQuery200Response": {
       "type": "object",
       "example": null
     },
-    "CmsGetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200Response": {
+    "GetCmsBlogs202609TagsCursorCmsBlogsV3TagsCursor200Response": {
       "type": "object",
       "example": null
     },
-    "CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200Response": {
+    "GetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200Response": {
       "type": "object",
       "example": null
     },

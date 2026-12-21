@@ -9,7 +9,7 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema : IAdditionalDataHolder, IParsable
+    public partial class CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response : IAdditionalDataHolder, IParsable
     #pragma warning restore CS1591
     , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
         // Track explicitly assigned nulls separately from absent properties.
@@ -22,21 +22,21 @@ namespace Soenneker.HubSpot.OpenApiClient.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>
-        /// Instantiates a new <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response"/> and sets the default values.
         /// </summary>
-        public CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema()
+        public CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response()
         {
             AdditionalData = new Dictionary<string, object>();
         }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema"/></returns>
+        /// <returns>A <see cref="global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609TagsCursorQueryCmsBlogsV3TagsCursorQuery200ResponseSchema(), parseNode);
+            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HubSpot.OpenApiClient.Models.CmsGetCmsBlogs202609PostsCursorCmsBlogsV3PostsCursor200Response(), parseNode);
         }
         /// <summary>
         /// The deserialization information for the current model
